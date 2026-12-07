@@ -1,0 +1,77 @@
+name: Build & Publish Docker Image (GHCR)
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+env:
+  REGISTRY: ghcr.io
+  IMAGE_NAME: ${{ github.repository }}
+
+jobs:
+  build-test-publish:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3
+
+      - name: Build Docker image locally for verification
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          push: false
+          load: true
+          tags: local-verify:test
+
+      - name: Run pytest API suite inside built Docker container
+        run: |
+          docker run --rm --entrypoint "" -w /app local-verify:test pytest -q tests/test_api.py
+
+      - name: Smoke-test live FastAPI (/health) & Classroom Simulator (port 8765)
+        run: |
+          docker run -d --name smoke-test -p 8000:8000 -p 8765:8765 local-verify:test
+          for i in $(seq 1 20); do
+            if curl -fsS http://127.0.0.1:8000/health && curl -fsS http://127.0.0.1:8765/ > /dev/null; then
+              echo "Both FastAPI (/health) and Classroom Simulator (8765) are UP!"
+              docker rm -f smoke-test
+              exit 0
+            fi
+            sleep 2
+          done
+          docker logs smoke-test || true
+          docker rm -f smoke-test || true
+          exit 1
+
+      - name: Log in to GitHub Container Registry (GHCR)
+        uses: docker/login-action@v3
+        with:
+          registry: ${{ env.REGISTRY }}
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Extract Docker metadata (tags & labels)
+        id: meta
+        uses: docker/metadata-action@v5
+        with:
+          images: ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}
+          tags: |
+            type=raw,value=latest,enable={{is_default_branch}}
+            type=sha,prefix=sha-
+
+      - name: Build and push verified image to GHCR
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          push: true
+          tags: ${{ steps.meta.outputs.tags }}
+          labels: ${{ steps.meta.outputs.labels }}
+          cache-from: type=gha
+          cache-to: type=gha,mode=max

@@ -1,0 +1,24 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: ghcr.io/sachinteggelli01/jharkhand-vernacular-pedagogy-app:latest
+    container_name: jharkhand-pedagogy-api
+    environment:
+      - APP_MODE=api
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+
+  simulator:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: ghcr.io/sachinteggelli01/jharkhand-vernacular-pedagogy-app:latest
+    container_name: jharkhand-classroom-simulator
+    environment:
+      - APP_MODE=simulator
+    ports:
+      - "8765:8765"
+    restart: unless-stopped

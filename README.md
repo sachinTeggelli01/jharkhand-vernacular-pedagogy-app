@@ -36,6 +36,23 @@ Built for Indian primary school children (Grades 1–5) and rural teachers in Jh
 
 ---
 
+## Docker Deployment (GitHub Container Registry)
+
+Run both the **FastAPI Vernacular Pedagogy Backend** (`http://localhost:8000/docs`) and the **100% Offline Jharkhand Classroom Simulator** (`http://localhost:8765`) in a single container:
+
+```bash
+docker pull ghcr.io/sachinteggelli01/jharkhand-vernacular-pedagogy-app:latest
+docker run -p 8000:8000 -p 8765:8765 ghcr.io/sachinteggelli01/jharkhand-vernacular-pedagogy-app:latest
+```
+
+Or launch as separate services using Docker Compose:
+
+```bash
+docker compose up --build
+```
+
+---
+
 ## Building the Android App
 
 Requirements: **JDK 17**, **Android Studio Ladybug+** (or Gradle wrapper with Android SDK 34).
