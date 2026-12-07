@@ -1,0 +1,13 @@
+# Core (Python 3.10+ stdlib handles build_curriculum_db.py & benchmark_offline_pipeline.py with zero deps)
+# Install these packages when running ONNX quantization & model packaging:
+
+torch>=2.3.0
+transformers>=4.44.0
+sentencepiece>=0.2.0
+optimum[onnxruntime]>=1.21.0
+onnx>=1.16.0
+onnxruntime>=1.19.2
+numpy>=1.26.4
+sacrebleu>=2.4.2
+tqdm>=4.66.4
+requests>=2.32.3

@@ -1,0 +1,115 @@
+{
+  "fts5_tier1_benchmark": {
+    "queries_executed": 510,
+    "top1_accuracy_pct": 100.0,
+    "p50_ms": 0.529,
+    "p95_ms": 1.649,
+    "p99_ms": 2.132,
+    "max_ms": 3.537,
+    "tier1_sla_50ms_pass": true
+  },
+  "transliterator_benchmark": {
+    "samples_tested": 9,
+    "passed": 9,
+    "pass_rate_pct": 100.0,
+    "total_time_ms": 8.779,
+    "samples": [
+      {
+        "ol_chiki": "ᱡᱚᱦᱟᱨ",
+        "devanagari": "जोहार",
+        "ipa": "dʒɔhar",
+        "roundtrip_ol": "ᱡᱳᱦᱟᱨ"
+      },
+      {
+        "ol_chiki": "ᱫᱟᱜ",
+        "devanagari": "दाग",
+        "ipa": "d̪aɡ",
+        "roundtrip_ol": "ᱫᱟᱜ"
+      },
+      {
+        "ol_chiki": "ᱩᱞ",
+        "devanagari": "उल",
+        "ipa": "ul",
+        "roundtrip_ol": "ᱩᱞ"
+      },
+      {
+        "ol_chiki": "ᱦᱟᱠᱩ",
+        "devanagari": "हाकु",
+        "ipa": "haku",
+        "roundtrip_ol": "ᱦᱟᱠᱩ"
+      },
+      {
+        "ol_chiki": "ᱫᱟᱨᱮ",
+        "devanagari": "दारे",
+        "ipa": "d̪are",
+        "roundtrip_ol": "ᱫᱟᱨᱮ"
+      },
+      {
+        "ol_chiki": "ᱵᱟᱦᱟ",
+        "devanagari": "बाहा",
+        "ipa": "baha",
+        "roundtrip_ol": "ᱵᱟᱦᱟ"
+      },
+      {
+        "ol_chiki": "ᱯᱚᱛᱚᱵ",
+        "devanagari": "पोतोब",
+        "ipa": "pɔt̪ɔb",
+        "roundtrip_ol": "ᱯᱳᱛᱳᱵ"
+      },
+      {
+        "ol_chiki": "ᱥᱤᱸᱜᱤ",
+        "devanagari": "सिँगि",
+        "ipa": "sĩɡi",
+        "roundtrip_ol": "ᱥᱤᱸᱜᱤ"
+      },
+      {
+        "ol_chiki": "᱑᱒᱓᱔᱕᱖᱗᱘᱙᱐",
+        "devanagari": "१२३४५६७८९०",
+        "ipa": "᱑᱒᱓᱔᱕᱖᱗᱘᱙᱐",
+        "roundtrip_ol": "᱑᱒᱓᱔᱕᱖᱗᱘᱙᱐"
+      }
+    ]
+  },
+  "numeracy_0_99_benchmark": {
+    "range_verified": "0-99",
+    "languages_verified": 4,
+    "entries_checked": 400,
+    "accuracy_pct": 100.0,
+    "total_time_ms": 0.355
+  },
+  "curriculum_db_audit": {
+    "db_size_kb": 412.0,
+    "table_counts": {
+      "phrases": 377,
+      "glossary_terms": 86,
+      "fln_outcomes": 10,
+      "flashcards": 32,
+      "lesson_scripts": 19
+    },
+    "fln_grades_covered": [
+      1,
+      2,
+      3
+    ],
+    "fln_domains_covered": [
+      "LITERACY",
+      "NUMERACY"
+    ],
+    "language_packs_present": [
+      "hoc",
+      "sat",
+      "unr"
+    ]
+  },
+  "bundle_budget": {
+    "max_bundle_mb": 350.0,
+    "estimated_apk_mb": 28.0,
+    "projected_models_mb": 217.1,
+    "projected_total_bundle_mb": 245.1,
+    "installed_assets_mb": 0.4892,
+    "bundle_budget_pass": true,
+    "max_ram_mb": 600,
+    "projected_peak_ram_mb": 499,
+    "ram_budget_pass": true
+  }
+}

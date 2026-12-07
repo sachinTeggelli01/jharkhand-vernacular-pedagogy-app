@@ -1,0 +1,778 @@
+[
+  {
+    "pack_id": "pack_plants",
+    "emoji": "🌱",
+    "topic_en": "Parts of a Plant",
+    "topic_hi": "पौधों के भाग",
+    "grade": 3,
+    "subject": "EVS",
+    "card_tint_hex": "#DCFCE7",
+    "worksheet": {
+      "metadata": {
+        "title_source": "पौधों के भाग",
+        "title_target": "वनस्पतींचे भाग",
+        "source_lang": "hi",
+        "target_lang": "mr",
+        "grade": 3,
+        "difficulty": "medium",
+        "estimated_minutes": 10,
+        "emoji": "🌱",
+        "engine_mode": "offline_pack"
+      },
+      "lesson_card": {
+        "summary_source": "पौधे के मुख्य भाग जड़, तना, पत्ती, फूल और फल होते हैं। जड़ मिट्टी से पानी खींचती है और हरी पत्तियाँ धूप में भोजन बनाती हैं।",
+        "summary_target": "वनस्पतीचे मुख्य भाग मूळ, खोड, पान, फूल आणि फळ हे आहेत. मूळ मातीतून पाणी शोषते आणि हिरवी पाने सूर्यप्रकाशात अन्न तयार करतात.",
+        "fun_fact_target": "झाडे आपल्याला ऑक्सिजन, सावली आणि गोड फळे देतात!"
+      },
+      "vocabulary": [
+        {"id": "v1", "icon_emoji": "🌿", "term_source": "जड़", "term_target": "मूळ", "pronunciation_hint": "mool", "simple_meaning_target": "जमिनीखाली असलेला भाग जो पाणी शोषतो."},
+        {"id": "v2", "icon_emoji": "🪵", "term_source": "तना", "term_target": "खोड", "pronunciation_hint": "khod", "simple_meaning_target": "वनस्पतीला ताठ उभे ठेवणारा भाग."},
+        {"id": "v3", "icon_emoji": "🍃", "term_source": "पत्ती", "term_target": "पान", "pronunciation_hint": "paan", "simple_meaning_target": "हिरवा भाग जो सूर्यप्रकाशात अन्न बनवतो."},
+        {"id": "v4", "icon_emoji": "🌺", "term_source": "फूल", "term_target": "फूल", "pronunciation_hint": "phool", "simple_meaning_target": "रंगीबेरंगी भाग ज्यापासून फळ तयार होते."}
+      ],
+      "mcqs": [
+        {
+          "id": "m1",
+          "question_source": "पौधे के लिए भोजन कौन-सा भाग बनाता है?",
+          "question_target": "वनस्पतीसाठी अन्न कोणता भाग तयार करतो?",
+          "options_source": ["जड़", "पत्ती", "पत्थर", "हवा"],
+          "options_target": ["मूळ", "पान", "दगड", "हवा"],
+          "correct_index": 1,
+          "explanation_source": "हरी पत्तियाँ सूर्य के प्रकाश से भोजन बनाती हैं।",
+          "explanation_target": "हिरवी पाने सूर्यप्रकाशाच्या मदतीने अन्न बनवतात."
+        },
+        {
+          "id": "m2",
+          "question_source": "मिट्टी से पानी कौन खींचता है?",
+          "question_target": "मातीतून पाणी कोण शोषून घेते?",
+          "options_source": ["जड़", "फूल", "बीज", "बादल"],
+          "options_target": ["मूळ", "फूल", "बी", "ढग"],
+          "correct_index": 0,
+          "explanation_source": "जड़ें मिट्टी के अंदर से पानी सोखती हैं।",
+          "explanation_target": "मुळे जमिनीतून पाणी आणि क्षार शोषतात."
+        },
+        {
+          "id": "m3",
+          "question_source": "पौधे को सीधा कौन खड़ा रखता है?",
+          "question_target": "वनस्पतीला सरळ आधार कोण देते?",
+          "options_source": ["रेत", "तना", "चाँद", "बर्फ"],
+          "options_target": ["वाळू", "खोड", "चंद्र", "बर्फ"],
+          "correct_index": 1,
+          "explanation_source": "तना पौधे को सहारा देता है।",
+          "explanation_target": "खोड वनस्पतीला मजबूत आधार देते."
+        }
+      ],
+      "fill_blanks": [
+        {
+          "id": "f1",
+          "sentence_source": "____ मिट्टी से पानी खींचती है।",
+          "sentence_target": "____ मातीतून पाणी शोषून घेते.",
+          "answer_source": "जड़",
+          "answer_target": "मूळ",
+          "word_chips": ["मूळ", "पान", "फूल", "बी"]
+        },
+        {
+          "id": "f2",
+          "sentence_source": "हरी ____ धूप में भोजन बनाती है।",
+          "sentence_target": "हिरवे ____ सूर्यप्रकाशात अन्न तयार करते.",
+          "answer_source": "पत्ती",
+          "answer_target": "पान",
+          "word_chips": ["खोड", "पान", "दगड", "फळ"]
+        }
+      ],
+      "match_pairs": [
+        {"id": "p1", "left_source": "जड़", "right_target": "मूळ"},
+        {"id": "p2", "left_source": "तना", "right_target": "खोड"},
+        {"id": "p3", "left_source": "पत्ती", "right_target": "पान"},
+        {"id": "p4", "left_source": "बीज", "right_target": "बी"}
+      ],
+      "true_false": [
+        {"id": "t1", "statement_source": "पौधों को बढ़ने के लिए धूप चाहिए।", "statement_target": "वनस्पतींना वाढण्यासाठी सूर्यप्रकाश लागतो.", "is_true": true, "explanation_target": "सूर्यप्रकाशात पाने अन्न तयार करतात."},
+        {"id": "t2", "statement_source": "जड़ें आसमान में उड़ती हैं।", "statement_target": "मुळे आकाशात उडतात.", "is_true": false, "explanation_target": "मुळे जमिनीच्या खाली मातीत वाढतात."}
+      ],
+      "word_scrambles": [
+        {"id": "s1", "clue_source": "पत्ती (Marathi)", "clue_emoji": "🍃", "answer_target": "पान", "scrambled_tokens": ["न", "पा"]},
+        {"id": "s2", "clue_source": "तना (Marathi)", "clue_emoji": "🪵", "answer_target": "खोड", "scrambled_tokens": ["ड", "खो"]}
+      ]
+    }
+  },
+  {
+    "pack_id": "pack_water_cycle",
+    "emoji": "🌧️",
+    "topic_en": "Water Cycle",
+    "topic_hi": "जल चक्र",
+    "grade": 4,
+    "subject": "Science",
+    "card_tint_hex": "#E0F2FE",
+    "worksheet": {
+      "metadata": {
+        "title_source": "जल चक्र",
+        "title_target": "The Water Cycle",
+        "source_lang": "hi",
+        "target_lang": "en",
+        "grade": 4,
+        "difficulty": "medium",
+        "estimated_minutes": 10,
+        "emoji": "🌧️",
+        "engine_mode": "offline_pack"
+      },
+      "lesson_card": {
+        "summary_source": "सूरज की गर्मी से नदियों और तालाबों का पानी भाप बनकर ऊपर उठता है। ऊपर ठंडा होकर बादल बनता है और बारिश के रूप में धरती पर लौट आता है।",
+        "summary_target": "Sunlight heats river and pond water into vapor that rises to the sky. It cools into clouds and falls back to Earth as rain.",
+        "fun_fact_target": "Every drop of rain you see has travelled through the sky millions of times!"
+      },
+      "vocabulary": [
+        {"id": "v1", "icon_emoji": "💨", "term_source": "भाप", "term_target": "Vapor", "pronunciation_hint": "vay-per", "simple_meaning_target": "Water turned into invisible gas by heat."},
+        {"id": "v2", "icon_emoji": "☁️", "term_source": "बादल", "term_target": "Cloud", "pronunciation_hint": "klowd", "simple_meaning_target": "Tiny cooled water drops floating in the sky."},
+        {"id": "v3", "icon_emoji": "🌧️", "term_source": "बारिश", "term_target": "Rain", "pronunciation_hint": "rayn", "simple_meaning_target": "Water drops falling from clouds to the ground."},
+        {"id": "v4", "icon_emoji": "🏞️", "term_source": "नदी", "term_target": "River", "pronunciation_hint": "ri-ver", "simple_meaning_target": "A flowing stream of fresh water on land."}
+      ],
+      "mcqs": [
+        {
+          "id": "m1",
+          "question_source": "तालाब के पानी को भाप कौन बनाता है?",
+          "question_target": "What heats pond water into vapor?",
+          "options_source": ["सूरज की गर्मी", "चाँद", "पत्थर", "पेड़"],
+          "options_target": ["Sun's heat", "The Moon", "Stones", "Trees"],
+          "correct_index": 0,
+          "explanation_source": "सूरज की गर्मी से पानी भाप बनता है।",
+          "explanation_target": "Heat from the Sun causes water to evaporate."
+        },
+        {
+          "id": "m2",
+          "question_source": "ऊपर जाकर भाप ठंडी होकर क्या बनाती है?",
+          "question_target": "What does cooled vapor form high in the sky?",
+          "options_source": ["मिट्टी", "बादल", "पहाड़", "रेत"],
+          "options_target": ["Soil", "Clouds", "Mountains", "Sand"],
+          "correct_index": 1,
+          "explanation_source": "ठंडी भाप मिलकर बादल बनाती है।",
+          "explanation_target": "Cooled water vapor condenses into clouds."
+        },
+        {
+          "id": "m3",
+          "question_source": "बादलों से धरती पर क्या गिरता है?",
+          "question_target": "What falls from heavy clouds to Earth?",
+          "options_source": ["पत्ते", "बारिश", "रेत", "लकड़ी"],
+          "options_target": ["Leaves", "Rain", "Sand", "Wood"],
+          "correct_index": 1,
+          "explanation_source": "भारी बादलों से पानी बारिश बनकर गिरता है।",
+          "explanation_target": "Heavy water droplets fall down as rain."
+        }
+      ],
+      "fill_blanks": [
+        {
+          "id": "f1",
+          "sentence_source": "सूरज की गर्मी से पानी ____ बन जाता है।",
+          "sentence_target": "Heat from the Sun turns water into ____.",
+          "answer_source": "भाप",
+          "answer_target": "Vapor",
+          "word_chips": ["Vapor", "Stone", "Leaf", "Sand"]
+        },
+        {
+          "id": "f2",
+          "sentence_source": "आसमान में ____ से बारिश होती है।",
+          "sentence_target": "Rain falls from ____ in the sky.",
+          "answer_source": "बादल",
+          "answer_target": "Clouds",
+          "word_chips": ["Roots", "Clouds", "Rocks", "Roads"]
+        }
+      ],
+      "match_pairs": [
+        {"id": "p1", "left_source": "भाप", "right_target": "Vapor"},
+        {"id": "p2", "left_source": "बादल", "right_target": "Cloud"},
+        {"id": "p3", "left_source": "बारिश", "right_target": "Rain"},
+        {"id": "p4", "left_source": "नदी", "right_target": "River"}
+      ],
+      "true_false": [
+        {"id": "t1", "statement_source": "जल चक्र लगातार चलता रहता है।", "statement_target": "The water cycle keeps going round and round.", "is_true": true, "explanation_target": "Water continuously evaporates, forms clouds, and rains again."},
+        {"id": "t2", "statement_source": "हमें पानी बर्बाद करना चाहिए।", "statement_target": "We should waste clean drinking water.", "is_true": false, "explanation_target": "Water is precious and every drop must be saved."}
+      ],
+      "word_scrambles": [
+        {"id": "s1", "clue_source": "बारिश (English)", "clue_emoji": "🌧️", "answer_target": "RAIN", "scrambled_tokens": ["N", "A", "I", "R"]},
+        {"id": "s2", "clue_source": "बादल (English)", "clue_emoji": "☁️", "answer_target": "CLOUD", "scrambled_tokens": ["D", "L", "O", "C", "U"]}
+      ]
+    }
+  },
+  {
+    "pack_id": "pack_solar_system",
+    "emoji": "🪐",
+    "topic_en": "Solar System",
+    "topic_hi": "सौर मंडल",
+    "grade": 5,
+    "subject": "Science",
+    "card_tint_hex": "#EDE9FE",
+    "worksheet": {
+      "metadata": {
+        "title_source": "Our Solar System",
+        "title_target": "हमारा सौर मंडल",
+        "source_lang": "en",
+        "target_lang": "hi",
+        "grade": 5,
+        "difficulty": "challenge",
+        "estimated_minutes": 12,
+        "emoji": "🪐",
+        "engine_mode": "offline_pack"
+      },
+      "lesson_card": {
+        "summary_source": "The Sun is a huge star at the center of our Solar System. Eight planets, including our home Earth, travel around the Sun.",
+        "summary_target": "सूरज हमारे सौर मंडल के केंद्र में एक विशाल तारा है। हमारी पृथ्वी सहित आठ ग्रह सूरज के चारों ओर घूमते हैं।",
+        "fun_fact_target": "पृथ्वी को नीला ग्रह कहते हैं क्योंकि इसका ज़्यादातर हिस्सा पानी से ढका है!"
+      },
+      "vocabulary": [
+        {"id": "v1", "icon_emoji": "☀️", "term_source": "Sun", "term_target": "सूरज", "pronunciation_hint": "soo-raj", "simple_meaning_target": "गर्मी और रोशनी देने वाला हमारा तारा।"},
+        {"id": "v2", "icon_emoji": "🌍", "term_source": "Earth", "term_target": "पृथ्वी", "pronunciation_hint": "prith-vee", "simple_meaning_target": "हमारा ग्रह जहाँ जीवन और पानी है।"},
+        {"id": "v3", "icon_emoji": "🌙", "term_source": "Moon", "term_target": "चाँद", "pronunciation_hint": "chaand", "simple_meaning_target": "पृथ्वी के चारों ओर घूमने वाला उपग्रह।"},
+        {"id": "v4", "icon_emoji": "🪐", "term_source": "Planet", "term_target": "ग्रह", "pronunciation_hint": "grah", "simple_meaning_target": "आकाशीय पिंड जो सूरज की परिक्रमा करता है।"}
+      ],
+      "mcqs": [
+        {
+          "id": "m1",
+          "question_source": "How many planets orbit the Sun?",
+          "question_target": "सूरज के चारों ओर कितने ग्रह घूमते हैं?",
+          "options_source": ["Five", "Eight", "Two", "Twenty"],
+          "options_target": ["पाँच", "आठ", "दो", "बीस"],
+          "correct_index": 1,
+          "explanation_source": "There are 8 planets in our Solar System.",
+          "explanation_target": "हमारे सौर मंडल में कुल आठ ग्रह हैं।"
+        },
+        {
+          "id": "m2",
+          "question_source": "Which planet is our home?",
+          "question_target": "हम किस ग्रह पर रहते हैं?",
+          "options_source": ["Mars", "Earth", "Saturn", "Mercury"],
+          "options_target": ["मंगल", "पृथ्वी", "शनि", "बुध"],
+          "correct_index": 1,
+          "explanation_source": "Earth has air and water for life.",
+          "explanation_target": "पृथ्वी पर हवा और पानी होने से जीवन संभव है।"
+        },
+        {
+          "id": "m3",
+          "question_source": "What gives Earth light and warmth?",
+          "question_target": "पृथ्वी को रोशनी और गर्मी कौन देता है?",
+          "options_source": ["The Sun", "Clouds", "Rocks", "Rivers"],
+          "options_target": ["सूरज", "बादल", "चट्टानें", "नदियाँ"],
+          "correct_index": 0,
+          "explanation_source": "The Sun is our closest star.",
+          "explanation_target": "सूरज पृथ्वी का सबसे निकटतम तारा है।"
+        }
+      ],
+      "fill_blanks": [
+        {
+          "id": "f1",
+          "sentence_source": "The ____ is a bright star at the center.",
+          "sentence_target": "____ सौर मंडल के केंद्र में चमकता तारा है।",
+          "answer_source": "Sun",
+          "answer_target": "सूरज",
+          "word_chips": ["सूरज", "चाँद", "पहाड़", "नदी"]
+        },
+        {
+          "id": "f2",
+          "sentence_source": "We live on planet ____.",
+          "sentence_target": "हम ____ ग्रह पर रहते हैं।",
+          "answer_source": "Earth",
+          "answer_target": "पृथ्वी",
+          "word_chips": ["शनि", "पृथ्वी", "तारा", "हवा"]
+        }
+      ],
+      "match_pairs": [
+        {"id": "p1", "left_source": "Sun", "right_target": "सूरज"},
+        {"id": "p2", "left_source": "Earth", "right_target": "पृथ्वी"},
+        {"id": "p3", "left_source": "Moon", "right_target": "चाँद"},
+        {"id": "p4", "left_source": "Star", "right_target": "तारा"}
+      ],
+      "true_false": [
+        {"id": "t1", "statement_source": "The Sun is a star.", "statement_target": "सूरज एक तारा है।", "is_true": true, "explanation_target": "सूरज अपनी रोशनी खुद पैदा करने वाला तारा है।"},
+        {"id": "t2", "statement_source": "The Moon is bigger than the Sun.", "statement_target": "चाँद सूरज से बड़ा है।", "is_true": false, "explanation_target": "सूरज चाँद से कई गुना बड़ा है।"}
+      ],
+      "word_scrambles": [
+        {"id": "s1", "clue_source": "Star (Hindi)", "clue_emoji": "⭐", "answer_target": "तारा", "scrambled_tokens": ["रा", "ता"]},
+        {"id": "s2", "clue_source": "Sun (Hindi)", "clue_emoji": "☀️", "answer_target": "सूरज", "scrambled_tokens": ["ज", "सू", "र"]}
+      ]
+    }
+  },
+  {
+    "pack_id": "pack_our_body",
+    "emoji": "🧠",
+    "topic_en": "Our Body & Senses",
+    "topic_hi": "हमारा शरीर",
+    "grade": 2,
+    "subject": "EVS",
+    "card_tint_hex": "#FFEDD5",
+    "worksheet": {
+      "metadata": {
+        "title_source": "हमारा शरीर और ज्ञानेंद्रियाँ",
+        "title_target": "आपले शरीर आणि ज्ञानेंद्रिये",
+        "source_lang": "hi",
+        "target_lang": "mr",
+        "grade": 2,
+        "difficulty": "easy",
+        "estimated_minutes": 8,
+        "emoji": "🧠",
+        "engine_mode": "offline_pack"
+      },
+      "lesson_card": {
+        "summary_source": "हम आँखों से देखते हैं, कानों से सुनते हैं, नाक से सूँघते हैं, जीभ से स्वाद लेते हैं और हाथों से काम करते हैं।",
+        "summary_target": "आपण डोळ्यांनी पाहतो, कानांनी ऐकतो, नाकाने वास घेतो, जिभेने चव घेतो आणि हातांनी कामे करतो.",
+        "fun_fact_target": "आपल्या शरीरात पाच ज्ञानेंद्रिये असतात जी आपल्याला जगाची माहिती देतात!"
+      },
+      "vocabulary": [
+        {"id": "v1", "icon_emoji": "👀", "term_source": "आँख", "term_target": "डोळा", "pronunciation_hint": "do-laa", "simple_meaning_target": "पाहण्यासाठी मदत करणारा अवयव."},
+        {"id": "v2", "icon_emoji": "👂", "term_source": "कान", "term_target": "कान", "pronunciation_hint": "kaan", "simple_meaning_target": "आवाज ऐकण्यासाठी मदत करणारा अवयव."},
+        {"id": "v3", "icon_emoji": "👃", "term_source": "नाक", "term_target": "नाक", "pronunciation_hint": "naak", "simple_meaning_target": "श्वास आणि वास घेणारा अवयव."},
+        {"id": "v4", "icon_emoji": "✋", "term_source": "हाथ", "term_target": "हात", "pronunciation_hint": "haat", "simple_meaning_target": "लिहिणे आणि वस्तू धरण्यासाठी अवयव."}
+      ],
+      "mcqs": [
+        {
+          "id": "m1",
+          "question_source": "हम किताब किस अंग से देखते हैं?",
+          "question_target": "आपण पुस्तक कोणत्या अवयवाने पाहतो?",
+          "options_source": ["कान", "आँख", "पैर", "नाक"],
+          "options_target": ["कान", "डोळे", "पाय", "नाक"],
+          "correct_index": 1,
+          "explanation_source": "आँखें हमें देखने में मदद करती हैं।",
+          "explanation_target": "डोळ्यांमुळे आपण रंग आणि अक्षरे पाहू शकतो."
+        },
+        {
+          "id": "m2",
+          "question_source": "हम संगीत किससे सुनते हैं?",
+          "question_target": "आपण गाणे कशाने ऐकतो?",
+          "options_source": ["कान", "हाथ", "दाँत", "बाल"],
+          "options_target": ["कान", "हात", "दात", "केस"],
+          "correct_index": 0,
+          "explanation_source": "कान से हमें आवाज़ सुनाई देती है।",
+          "explanation_target": "कानांमुळे आपल्याला सर्व आवाज ऐकू येतात."
+        },
+        {
+          "id": "m3",
+          "question_source": "फूल की खुशबू किससे आती है?",
+          "question_target": "फुलाचा सुगंध कशाने कळतो?",
+          "options_source": ["पैर", "नाक", "कंधा", "घुटने"],
+          "options_target": ["पाय", "नाक", "खांदा", "गुडघा"],
+          "correct_index": 1,
+          "explanation_source": "नाक से हम सूँघते और साँस लेते हैं।",
+          "explanation_target": "नाकाने आपण श्वास घेतो आणि सुगंध ओळखतो."
+        }
+      ],
+      "fill_blanks": [
+        {
+          "id": "f1",
+          "sentence_source": "हम ____ से सुनते हैं।",
+          "sentence_target": "आपण ____ ने ऐकतो.",
+          "answer_source": "कान",
+          "answer_target": "कान",
+          "word_chips": ["कान", "पाय", "दात", "केस"]
+        },
+        {
+          "id": "f2",
+          "sentence_source": "हम ____ से लिखते हैं।",
+          "sentence_target": "आपण ____ ने लिहितो.",
+          "answer_source": "हाथ",
+          "answer_target": "हात",
+          "word_chips": ["नाक", "हात", "डोळे", "कान"]
+        }
+      ],
+      "match_pairs": [
+        {"id": "p1", "left_source": "आँख", "right_target": "डोळा"},
+        {"id": "p2", "left_source": "हाथ", "right_target": "हात"},
+        {"id": "p3", "left_source": "पैर", "right_target": "पाय"},
+        {"id": "p4", "left_source": "दाँत", "right_target": "दात"}
+      ],
+      "true_false": [
+        {"id": "t1", "statement_source": "हमारे दो हाथ होते हैं।", "statement_target": "आपल्याला दोन हात असतात.", "is_true": true, "explanation_target": "प्रत्येक माणसाला दोन हात आणि दोन पाय असतात."},
+        {"id": "t2", "statement_source": "हम पैरों से सुनते हैं।", "statement_target": "आपण पायांनी ऐकतो.", "is_true": false, "explanation_target": "आपण कानांनी ऐकतो आणि पायांनी चालतो."}
+      ],
+      "word_scrambles": [
+        {"id": "s1", "clue_source": "आँख (Marathi)", "clue_emoji": "👀", "answer_target": "डोळा", "scrambled_tokens": ["ळा", "डो"]},
+        {"id": "s2", "clue_source": "हाथ (Marathi)", "clue_emoji": "✋", "answer_target": "हात", "scrambled_tokens": ["त", "हा"]}
+      ]
+    }
+  },
+  {
+    "pack_id": "pack_fractions",
+    "emoji": "🔢",
+    "topic_en": "Numbers & Fractions",
+    "topic_hi": "संख्याएँ और भिन्न",
+    "grade": 4,
+    "subject": "Math",
+    "card_tint_hex": "#FEF3C7",
+    "worksheet": {
+      "metadata": {
+        "title_source": "Numbers & Fun Fractions",
+        "title_target": "संख्याएँ और मज़ेदार भिन्न",
+        "source_lang": "en",
+        "target_lang": "hi",
+        "grade": 4,
+        "difficulty": "medium",
+        "estimated_minutes": 10,
+        "emoji": "🔢",
+        "engine_mode": "offline_pack"
+      },
+      "lesson_card": {
+        "summary_source": "A fraction shows an equal part of a whole roti or fruit. Half (1/2) means 1 out of 2 equal parts, and a quarter (1/4) means 1 out of 4 equal parts.",
+        "summary_target": "भिन्न किसी पूरी रोटी या फल का बराबर हिस्सा दिखाता है। आधा (1/2) मतलब 2 बराबर हिस्सों में से 1, और चौथाई (1/4) मतलब 4 में से 1 हिस्सा।",
+        "fun_fact_target": "जब आप 1 पराठा अपने दोस्त के साथ आधा-आधा बाँटते हैं, तो हर किसी को 1/2 मिलता है!"
+      },
+      "vocabulary": [
+        {"id": "v1", "icon_emoji": "🫓", "term_source": "Whole", "term_target": "पूरा", "pronunciation_hint": "poo-raa", "simple_meaning_target": "बिना कटा हुआ पूरा भाग (1)।"},
+        {"id": "v2", "icon_emoji": "🌗", "term_source": "Half", "term_target": "आधा", "pronunciation_hint": "aa-dhaa", "simple_meaning_target": "दो बराबर हिस्सों में से एक (1/2)।"},
+        {"id": "v3", "icon_emoji": "🍕", "term_source": "Quarter", "term_target": "चौथाई", "pronunciation_hint": "chau-thaa-ee", "simple_meaning_target": "चार बराबर हिस्सों में से एक (1/4)।"},
+        {"id": "v4", "icon_emoji": "➕", "term_source": "Addition", "term_target": "जोड़", "pronunciation_hint": "jod", "simple_meaning_target": "दो संख्याओं को आपस में मिलाना।"}
+      ],
+      "mcqs": [
+        {
+          "id": "m1",
+          "question_source": "If 1 roti is cut into 2 equal pieces, each piece is:",
+          "question_target": "अगर 1 रोटी के 2 बराबर टुकड़े किए जाएँ, तो हर टुकड़ा कितना होगा?",
+          "options_source": ["Half (1/2)", "Quarter (1/4)", "Two (2)", "Zero (0)"],
+          "options_target": ["आधा (1/2)", "चौथाई (1/4)", "दो (2)", "शून्य (0)"],
+          "correct_index": 0,
+          "explanation_source": "Two equal parts make halves.",
+          "explanation_target": "दो बराबर टुकड़ों में से एक को आधा (1/2) कहते हैं।"
+        },
+        {
+          "id": "m2",
+          "question_source": "How many quarters make 1 whole?",
+          "question_target": "कितने चौथाई (1/4) मिलकर 1 पूरा बनाते हैं?",
+          "options_source": ["2", "3", "4", "6"],
+          "options_target": ["2", "3", "4", "6"],
+          "correct_index": 2,
+          "explanation_source": "Four 1/4 pieces equal 1 whole.",
+          "explanation_target": "चार चौथाई हिस्से मिलकर 1 पूरा भाग बनाते हैं।"
+        },
+        {
+          "id": "m3",
+          "question_source": "What is 15 + 10?",
+          "question_target": "15 + 10 कितना होता है?",
+          "options_source": ["20", "25", "30", "15"],
+          "options_target": ["20", "25", "30", "15"],
+          "correct_index": 1,
+          "explanation_source": "15 plus 10 equals 25.",
+          "explanation_target": "15 में 10 जोड़ने पर 25 आता है।"
+        }
+      ],
+      "fill_blanks": [
+        {
+          "id": "f1",
+          "sentence_source": "Two halves make one ____.",
+          "sentence_target": "दो आधे मिलकर एक ____ बनाते हैं।",
+          "answer_source": "Whole",
+          "answer_target": "पूरा",
+          "word_chips": ["पूरा", "शून्य", "दस", "कम"]
+        },
+        {
+          "id": "f2",
+          "sentence_source": "1/4 is called a ____.",
+          "sentence_target": "1/4 को ____ कहते हैं।",
+          "answer_source": "Quarter",
+          "answer_target": "चौथाई",
+          "word_chips": ["आधा", "चौथाई", "दोगुना", "जोड़"]
+        }
+      ],
+      "match_pairs": [
+        {"id": "p1", "left_source": "Half", "right_target": "आधा"},
+        {"id": "p2", "left_source": "Quarter", "right_target": "चौथाई"},
+        {"id": "p3", "left_source": "Whole", "right_target": "पूरा"},
+        {"id": "p4", "left_source": "Addition", "right_target": "जोड़"}
+      ],
+      "true_false": [
+        {"id": "t1", "statement_source": "1/2 is bigger than 1/4.", "statement_target": "आधा (1/2) चौथाई (1/4) से बड़ा होता है।", "is_true": true, "explanation_target": "आधा हिस्सा चौथाई के दोगुने के बराबर होता है।"},
+        {"id": "t2", "statement_source": "5 + 5 equals 12.", "statement_target": "5 + 5 बराबर 12 होता है।", "is_true": false, "explanation_target": "5 + 5 बराबर 10 होता है।"}
+      ],
+      "word_scrambles": [
+        {"id": "s1", "clue_source": "Half (Hindi)", "clue_emoji": "🌗", "answer_target": "आधा", "scrambled_tokens": ["धा", "आ"]},
+        {"id": "s2", "clue_source": "Whole (Hindi)", "clue_emoji": "🫓", "answer_target": "पूरा", "scrambled_tokens": ["रा", "पू"]}
+      ]
+    }
+  },
+  {
+    "pack_id": "pack_animals",
+    "emoji": "🐘",
+    "topic_en": "Animals Around Us",
+    "topic_hi": "हमारे आसपास के जानवर",
+    "grade": 1,
+    "subject": "EVS",
+    "card_tint_hex": "#FCE7F3",
+    "worksheet": {
+      "metadata": {
+        "title_source": "हमारे आसपास के जानवर",
+        "title_target": "Animals Around Us",
+        "source_lang": "hi",
+        "target_lang": "en",
+        "grade": 1,
+        "difficulty": "easy",
+        "estimated_minutes": 8,
+        "emoji": "🐘",
+        "engine_mode": "offline_pack"
+      },
+      "lesson_card": {
+        "summary_source": "गाय और कुत्ता हमारे पास गाँव और घरों में रहते हैं। बाघ और हाथी जंगल में रहते हैं। मछली पानी में तैरती है।",
+        "summary_target": "Cows and dogs live near our homes and farms. Tigers and elephants live in the forest. Fish swim in water.",
+        "fun_fact_target": "The Tiger is India's national animal and the Peacock is our national bird!"
+      },
+      "vocabulary": [
+        {"id": "v1", "icon_emoji": "🐄", "term_source": "गाय", "term_target": "Cow", "pronunciation_hint": "kow", "simple_meaning_target": "A gentle farm animal that gives us milk."},
+        {"id": "v2", "icon_emoji": "🐘", "term_source": "हाथी", "term_target": "Elephant", "pronunciation_hint": "el-e-fant", "simple_meaning_target": "A big forest animal with a long trunk."},
+        {"id": "v3", "icon_emoji": "🐟", "term_source": "मछली", "term_target": "Fish", "pronunciation_hint": "fish", "simple_meaning_target": "An animal that lives and swims in water."},
+        {"id": "v4", "icon_emoji": "🦚", "term_source": "मोर", "term_target": "Peacock", "pronunciation_hint": "pee-kok", "simple_meaning_target": "A colorful bird that dances in the rain."}
+      ],
+      "mcqs": [
+        {
+          "id": "m1",
+          "question_source": "हमें दूध कौन देता है?",
+          "question_target": "Which animal gives us milk?",
+          "options_source": ["गाय", "मछली", "कौआ", "बाघ"],
+          "options_target": ["Cow", "Fish", "Crow", "Tiger"],
+          "correct_index": 0,
+          "explanation_source": "गाय हमें पौष्टिक दूध देती है।",
+          "explanation_target": "Cows give us healthy milk."
+        },
+        {
+          "id": "m2",
+          "question_source": "मछली कहाँ रहती है?",
+          "question_target": "Where does a fish live?",
+          "options_source": ["पेड़ पर", "पानी में", "आसमान में", "रेत में"],
+          "options_target": ["On a tree", "In water", "In the sky", "In sand"],
+          "correct_index": 1,
+          "explanation_source": "मछली नदी और तालाब के पानी में रहती है।",
+          "explanation_target": "Fish breathe and swim underwater."
+        },
+        {
+          "id": "m3",
+          "question_source": "किस जानवर की लंबी सूँड़ होती है?",
+          "question_target": "Which animal has a long trunk?",
+          "options_source": ["बिल्ली", "हाथी", "बकरी", "चूहा"],
+          "options_target": ["Cat", "Elephant", "Goat", "Mouse"],
+          "correct_index": 1,
+          "explanation_source": "हाथी अपनी सूँड़ से पानी पीता और खाना खाता है।",
+          "explanation_target": "An elephant uses its trunk to drink and pick fruit."
+        }
+      ],
+      "fill_blanks": [
+        {
+          "id": "f1",
+          "sentence_source": "____ पानी में तैरती है।",
+          "sentence_target": "A ____ swims in water.",
+          "answer_source": "मछली",
+          "answer_target": "Fish",
+          "word_chips": ["Fish", "Cow", "Dog", "Goat"]
+        },
+        {
+          "id": "f2",
+          "sentence_source": "____ भारत का राष्ट्रीय पक्षी है।",
+          "sentence_target": "The ____ is India's national bird.",
+          "answer_source": "मोर",
+          "answer_target": "Peacock",
+          "word_chips": ["Peacock", "Tiger", "Fish", "Cat"]
+        }
+      ],
+      "match_pairs": [
+        {"id": "p1", "left_source": "गाय", "right_target": "Cow"},
+        {"id": "p2", "left_source": "हाथी", "right_target": "Elephant"},
+        {"id": "p3", "left_source": "मछली", "right_target": "Fish"},
+        {"id": "p4", "left_source": "मोर", "right_target": "Peacock"}
+      ],
+      "true_false": [
+        {"id": "t1", "statement_source": "चिड़िया आकाश में उड़ती है।", "statement_target": "Birds fly in the sky.", "is_true": true, "explanation_target": "Birds use their wings to fly."},
+        {"id": "t2", "statement_source": "हाथी बहुत छोटा जानवर है।", "statement_target": "An elephant is a very tiny animal.", "is_true": false, "explanation_target": "The elephant is the largest land animal."}
+      ],
+      "word_scrambles": [
+        {"id": "s1", "clue_source": "मछली (English)", "clue_emoji": "🐟", "answer_target": "FISH", "scrambled_tokens": ["H", "S", "I", "F"]},
+        {"id": "s2", "clue_source": "गाय (English)", "clue_emoji": "🐄", "answer_target": "COW", "scrambled_tokens": ["W", "O", "C"]}
+      ]
+    }
+  },
+  {
+    "pack_id": "pack_seasons",
+    "emoji": "🌦️",
+    "topic_en": "Seasons of India",
+    "topic_hi": "भारत के मौसम",
+    "grade": 2,
+    "subject": "EVS",
+    "card_tint_hex": "#CFFAFE",
+    "worksheet": {
+      "metadata": {
+        "title_source": "भारत के मौसम",
+        "title_target": "भारतातील ऋतू",
+        "source_lang": "hi",
+        "target_lang": "mr",
+        "grade": 2,
+        "difficulty": "easy",
+        "estimated_minutes": 8,
+        "emoji": "🌦️",
+        "engine_mode": "offline_pack"
+      },
+      "lesson_card": {
+        "summary_source": "भारत में तीन मुख्य मौसम होते हैं: गर्मी, बरसात और सर्दी। गर्मी में आम मिलते हैं, बरसात में छाता काम आता है और सर्दी में स्वेटर पहनते हैं।",
+        "summary_target": "भारतात तीन मुख्य ऋतू असतात: उन्हाळा, पावसाळा आणि हिवाळा. उन्हाळ्यात आंबे मिळतात, पावसाळ्यात छत्री वापरतो आणि हिवाळ्यात स्वेटर घालतो.",
+        "fun_fact_target": "पावसाळ्यात शेतकरी शेतात नवीन पिके लावतात आणि सर्वत्र हिरवळ दिसते!"
+      },
+      "vocabulary": [
+        {"id": "v1", "icon_emoji": "☀️", "term_source": "गर्मी", "term_target": "उन्हाळा", "pronunciation_hint": "un-haa-laa", "simple_meaning_target": "खूप ऊन आणि उष्णता असणारा ऋतू."},
+        {"id": "v2", "icon_emoji": "☔", "term_source": "बरसात", "term_target": "पावसाळा", "pronunciation_hint": "paa-vaa-saa-laa", "simple_meaning_target": "आकाशातून पाऊस पडणारा ऋतू."},
+        {"id": "v3", "icon_emoji": "🧣", "term_source": "सर्दी", "term_target": "हिवाळा", "pronunciation_hint": "hi-vaa-laa", "simple_meaning_target": "थंडी असणारा ऋतू जेव्हा स्वेटर घालतो."},
+        {"id": "v4", "icon_emoji": "☂️", "term_source": "छाता", "term_target": "छत्री", "pronunciation_hint": "chha-tree", "simple_meaning_target": "पावसापासून आणि उन्हापासून संरक्षण करणारी वस्तू."}
+      ],
+      "mcqs": [
+        {
+          "id": "m1",
+          "question_source": "हम छाता किस मौसम में ज़्यादा इस्तेमाल करते हैं?",
+          "question_target": "आपण छत्री कोणत्या ऋतूत जास्त वापरतो?",
+          "options_source": ["बरसात", "सर्दी", "रात", "सुबह"],
+          "options_target": ["पावसाळा", "हिवाळा", "रात्र", "सकाळ"],
+          "correct_index": 0,
+          "explanation_source": "बरसात में भीगने से बचने के लिए छाता लेते हैं।",
+          "explanation_target": "पावसापासून वाचण्यासाठी आपण छत्री आणि रेनकोट वापरतो."
+        },
+        {
+          "id": "m2",
+          "question_source": "हम गर्म स्वेटर कब पहनते हैं?",
+          "question_target": "आपण उबदार स्वेटर कधी घालतो?",
+          "options_source": ["गर्मी में", "सर्दी में", "बरसात में", "दोपहर में"],
+          "options_target": ["उन्हाळ्यात", "हिवाळ्यात", "पावसाळ्यात", "दुपारी"],
+          "correct_index": 1,
+          "explanation_source": "सर्दी में ठंड से बचने के लिए ऊनी कपड़े पहनते हैं।",
+          "explanation_target": "हिवाळ्यात थंडीपासून संरक्षणासाठी स्वेटर घालतो."
+        },
+        {
+          "id": "m3",
+          "question_source": "मीठे आम किस मौसम में पकते हैं?",
+          "question_target": "गोड आंबे कोणत्या ऋतूत मिळतात?",
+          "options_source": ["गर्मी", "सर्दी", "बरसात", "बर्फ"],
+          "options_target": ["उन्हाळा", "हिवाळा", "पावसाळा", "बर्फ"],
+          "correct_index": 0,
+          "explanation_source": "गर्मी के मौसम में आम और तरबूज़ मिलते हैं।",
+          "explanation_target": "उन्हाळ्यात गोड आंबे आणि कलिंगड येतात."
+        }
+      ],
+      "fill_blanks": [
+        {
+          "id": "f1",
+          "sentence_source": "____ में हम स्वेटर पहनते हैं।",
+          "sentence_target": "____ मध्ये आपण स्वेटर घालतो.",
+          "answer_source": "सर्दी",
+          "answer_target": "हिवाळा",
+          "word_chips": ["हिवाळा", "उन्हाळा", "छत्री", "आंबा"]
+        },
+        {
+          "id": "f2",
+          "sentence_source": "बारिश से बचने के लिए ____ खोलते हैं।",
+          "sentence_target": "पावसापासून वाचण्यासाठी ____ उघडतो.",
+          "answer_source": "छाता",
+          "answer_target": "छत्री",
+          "word_chips": ["छत्री", "बर्फ", "पंख", "स्वेटर"]
+        }
+      ],
+      "match_pairs": [
+        {"id": "p1", "left_source": "गर्मी", "right_target": "उन्हाळा"},
+        {"id": "p2", "left_source": "बरसात", "right_target": "पावसाळा"},
+        {"id": "p3", "left_source": "सर्दी", "right_target": "हिवाळा"},
+        {"id": "p4", "left_source": "छाता", "right_target": "छत्री"}
+      ],
+      "true_false": [
+        {"id": "t1", "statement_source": "बरसात में पेड़-पौधे हरे हो जाते हैं।", "statement_target": "पावसाळ्यात झाडे हिरवीगार होतात.", "is_true": true, "explanation_target": "पावसाच्या पाण्याने सर्व झाडांना नवीन पालवी फुटते."},
+        {"id": "t2", "statement_source": "गर्मी में बहुत ठंड लगती है।", "statement_target": "उन्हाळ्यात खूप थंडी वाजते.", "is_true": false, "explanation_target": "उन्हाळ्यात सूर्य खूप तापतो आणि गरमी होते."}
+      ],
+      "word_scrambles": [
+        {"id": "s1", "clue_source": "छाता (Marathi)", "clue_emoji": "☂️", "answer_target": "छत्री", "scrambled_tokens": ["त्री", "छ"]},
+        {"id": "s2", "clue_source": "सर्दी (Marathi)", "clue_emoji": "🧣", "answer_target": "हिवाळा", "scrambled_tokens": ["ळा", "हि", "वा"]}
+      ]
+    }
+  },
+  {
+    "pack_id": "pack_good_habits",
+    "emoji": "🌟",
+    "topic_en": "Good Habits",
+    "topic_hi": "अच्छी आदतें",
+    "grade": 1,
+    "subject": "Life Skills",
+    "card_tint_hex": "#FEF9C3",
+    "worksheet": {
+      "metadata": {
+        "title_source": "मेरी अच्छी आदतें",
+        "title_target": "My Good Habits",
+        "source_lang": "hi",
+        "target_lang": "en",
+        "grade": 1,
+        "difficulty": "easy",
+        "estimated_minutes": 8,
+        "emoji": "🌟",
+        "engine_mode": "offline_pack"
+      },
+      "lesson_card": {
+        "summary_source": "हमें सुबह जल्दी उठना चाहिए, रोज़ ब्रश करना चाहिए, खाने से पहले हाथ धोने चाहिए और सबकी मदद करनी चाहिए।",
+        "summary_target": "We should wake up early, brush our teeth daily, wash our hands before eating, and help our family and friends.",
+        "fun_fact_target": "Washing hands with soap for 20 seconds keeps germs far away!"
+      },
+      "vocabulary": [
+        {"id": "v1", "icon_emoji": "🧼", "term_source": "साबुन", "term_target": "Soap", "pronunciation_hint": "sohp", "simple_meaning_target": "Used with water to wash away dirt and germs."},
+        {"id": "v2", "icon_emoji": "🪥", "term_source": "दाँत साफ करना", "term_target": "Brush", "pronunciation_hint": "brush", "simple_meaning_target": "Cleaning teeth every morning and night."},
+        {"id": "v3", "icon_emoji": "🌅", "term_source": "सुबह", "term_target": "Morning", "pronunciation_hint": "mor-ning", "simple_meaning_target": "The fresh start of the day when the Sun rises."},
+        {"id": "v4", "icon_emoji": "🤝", "term_source": "मदद", "term_target": "Help", "pronunciation_hint": "help", "simple_meaning_target": "Being kind and supporting others."}
+      ],
+      "mcqs": [
+        {
+          "id": "m1",
+          "question_source": "खाना खाने से पहले हमें क्या करना चाहिए?",
+          "question_target": "What should we do before eating food?",
+          "options_source": ["हाथ धोना", "मिट्टी में खेलना", "सो जाना", "चिल्लाना"],
+          "options_target": ["Wash hands", "Play in mud", "Go to sleep", "Shout"],
+          "correct_index": 0,
+          "explanation_source": "हाथ धोने से कीटाणु दूर होते हैं।",
+          "explanation_target": "Clean hands keep our tummy healthy."
+        },
+        {
+          "id": "m2",
+          "question_source": "हमें दिन में कितनी बार ब्रश करना चाहिए?",
+          "question_target": "How many times a day should we brush our teeth?",
+          "options_source": ["कभी नहीं", "दो बार", "सप्ताह में एक बार", "साल में एक बार"],
+          "options_target": ["Never", "Twice daily", "Once a week", "Once a year"],
+          "correct_index": 1,
+          "explanation_source": "सुबह और रात में ब्रश करने से दाँत मजबूत रहते हैं।",
+          "explanation_target": "Brushing morning and night keeps teeth strong."
+        },
+        {
+          "id": "m3",
+          "question_source": "कचरा हमें कहाँ डालना चाहिए?",
+          "question_target": "Where should we throw paper trash?",
+          "options_source": ["सड़क पर", "कूड़ेदान में", "क्लास के फर्श पर", "नदी में"],
+          "options_target": ["On the road", "In the dustbin", "On the floor", "In a river"],
+          "correct_index": 1,
+          "explanation_source": "कूड़ेदान में कचरा डालने से स्कूल साफ रहता है।",
+          "explanation_target": "Using the dustbin keeps our school clean."
+        }
+      ],
+      "fill_blanks": [
+        {
+          "id": "f1",
+          "sentence_source": "खाने से पहले ____ से हाथ धोएँ।",
+          "sentence_target": "Wash hands with ____ before eating.",
+          "answer_source": "साबुन",
+          "answer_target": "Soap",
+          "word_chips": ["Soap", "Mud", "Chalk", "Paper"]
+        },
+        {
+          "id": "f2",
+          "sentence_source": "कचरा हमेशा ____ में डालें।",
+          "sentence_target": "Always throw waste in the ____.",
+          "answer_source": "कूड़ेदान",
+          "answer_target": "Dustbin",
+          "word_chips": ["Book", "Dustbin", "Desk", "Bag"]
+        }
+      ],
+      "match_pairs": [
+        {"id": "p1", "left_source": "साबुन", "right_target": "Soap"},
+        {"id": "p2", "left_source": "सुबह", "right_target": "Morning"},
+        {"id": "p3", "left_source": "मदद", "right_target": "Help"},
+        {"id": "p4", "left_source": "साफ", "right_target": "Clean"}
+      ],
+      "true_false": [
+        {"id": "t1", "statement_source": "बड़ों का सम्मान करना अच्छी आदत है।", "statement_target": "Respecting elders is a good habit.", "is_true": true, "explanation_target": "Polite words make everyone smile."},
+        {"id": "t2", "statement_source": "क्लास में कागज़ फाड़कर फेंकना चाहिए।", "statement_target": "We should throw torn paper on the classroom floor.", "is_true": false, "explanation_target": "We should always keep our classroom neat and clean."}
+      ],
+      "word_scrambles": [
+        {"id": "s1", "clue_source": "साबुन (English)", "clue_emoji": "🧼", "answer_target": "SOAP", "scrambled_tokens": ["P", "A", "O", "S"]},
+        {"id": "s2", "clue_source": "मदद (English)", "clue_emoji": "🤝", "answer_target": "HELP", "scrambled_tokens": ["L", "P", "E", "H"]}
+      ]
+    }
+  }
+]
