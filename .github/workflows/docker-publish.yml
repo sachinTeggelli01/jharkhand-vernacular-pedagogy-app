@@ -79,12 +79,29 @@ jobs:
           cache-from: type=gha
           cache-to: type=gha,mode=max
 
+      - name: Validate & sanitize Docker Hub token format (safe metadata only)
+        id: clean_dh
+        if: env.DOCKERHUB_USERNAME != '' && env.DOCKERHUB_TOKEN != ''
+        run: |
+          RAW="$DOCKERHUB_TOKEN"
+          EXTRACTED=$(printf '%s' "$RAW" | grep -oE 'dckr_pat_[A-Za-z0-9_-]+' | head -n 1 || true)
+          if [ -n "$EXTRACTED" ]; then
+            CLEAN="$EXTRACTED"
+            HAS_PAT="true"
+          else
+            CLEAN=$(printf '%s' "$RAW" | tr -d '\r\n' | sed 's/^[[:space:]]*//;s/[[:space:]]*$//')
+            HAS_PAT="false"
+          fi
+          echo "::add-mask::$CLEAN"
+          echo "clean_token=$CLEAN" >> "$GITHUB_OUTPUT"
+          echo "Token diagnostics (values never printed): raw_len=${#RAW}, clean_len=${#CLEAN}, has_dckr_pat_prefix=${HAS_PAT}"
+
       - name: Log in to Docker Hub
         if: env.DOCKERHUB_USERNAME != '' && env.DOCKERHUB_TOKEN != ''
         uses: docker/login-action@v3
         with:
           username: ${{ env.DOCKERHUB_USERNAME }}
-          password: ${{ env.DOCKERHUB_TOKEN }}
+          password: ${{ steps.clean_dh.outputs.clean_token }}
 
       - name: Extract Docker Hub metadata
         id: meta_dockerhub
