@@ -9,6 +9,8 @@ import com.google.gson.GsonBuilder
 import com.teamlearner.vernacularapp.data.local.AppDatabase
 import com.teamlearner.vernacularapp.data.local.CustomWordEntity
 import com.teamlearner.vernacularapp.data.local.FlashcardEntity
+import com.teamlearner.vernacularapp.data.local.LexiconEntryEntity
+import com.teamlearner.vernacularapp.data.local.StudentProgressEntity
 import com.teamlearner.vernacularapp.data.local.TranslationEntity
 import com.teamlearner.vernacularapp.data.local.UserProfileEntity
 import com.teamlearner.vernacularapp.data.local.WorksheetEntity
@@ -55,6 +57,7 @@ class OfflineRepository private constructor(private val appContext: Context) {
     private val flashcardDao = database.flashcardDao()
     private val lexiconDao = database.lexiconDao()
     private val customWordDao = database.customWordDao()
+    private val studentProgressDao = database.studentProgressDao()
 
     val tribalEngine: JharkhandTribalEngine = JharkhandTribalEngine(appContext, lexiconDao, customWordDao, gson)
     val translator: UniversalOfflineTranslator = UniversalOfflineTranslator(appContext, tribalEngine, gson)
@@ -73,10 +76,15 @@ class OfflineRepository private constructor(private val appContext: Context) {
     fun observeDeckNames(): Flow<List<String>> = flashcardDao.observeDeckNames()
     fun observeMasteredCardCount(): Flow<Int> = flashcardDao.observeMasteredCount()
     fun observeCustomVillageWords(): Flow<List<CustomWordEntity>> = customWordDao.observeAll()
+    fun observeStudentProgress(): Flow<List<StudentProgressEntity>> = studentProgressDao.observeAll()
 
     fun getTopicPictureChips(): List<TopicPictureChip> = worksheetEngine.topicPictureChips
     suspend fun getBundledPacks(): List<JharkhandPackTemplate> = worksheetEngine.getBundledPacks()
     suspend fun getCuratedPhrases(): List<JharkhandPhraseJsonItem> = tribalEngine.getCuratedPhrases()
+    suspend fun getAllLexiconEntries(): List<LexiconEntryEntity> = withContext(Dispatchers.IO) {
+        tribalEngine.ensureSeeded()
+        lexiconDao.getAll()
+    }
 
     /**
      * Seeds Room DB with the 373-concept Jharkhand Munda lexicon, default student profile,
@@ -113,6 +121,10 @@ class OfflineRepository private constructor(private val appContext: Context) {
         val existingCards = flashcardDao.observeAll().firstOrNull().orEmpty()
         if (existingCards.isEmpty()) {
             flashcardDao.insertAll(defaultJharkhandStarterFlashcards())
+        }
+
+        if (studentProgressDao.count() == 0) {
+            studentProgressDao.upsertAll(defaultJharkhandStudents())
         }
     }
 
@@ -155,6 +167,68 @@ class OfflineRepository private constructor(private val appContext: Context) {
         withContext(Dispatchers.IO) {
             profileDao.updateTribalScriptMode(mode.code)
         }
+
+    suspend fun updateGrade(grade: Int) = withContext(Dispatchers.IO) {
+        profileDao.updateGrade(grade.coerceIn(0, 5))
+    }
+
+    suspend fun addStudent(name: String, grade: Int, motherTongue: String, avatarEmoji: String = "🧒") =
+        withContext(Dispatchers.IO) {
+            if (name.isBlank()) return@withContext
+            studentProgressDao.upsert(
+                StudentProgressEntity(
+                    studentName = name.trim(),
+                    avatarEmoji = avatarEmoji,
+                    grade = grade.coerceIn(0, 3),
+                    motherTongue = motherTongue
+                )
+            )
+        }
+
+    suspend fun updateStudentGoal(studentId: Long, goal: String, nextStatus: String) =
+        withContext(Dispatchers.IO) {
+            when (goal) {
+                "HW" -> studentProgressDao.updateHwStatus(studentId, nextStatus)
+                "EC" -> studentProgressDao.updateEcStatus(studentId, nextStatus)
+                "IL" -> studentProgressDao.updateIlStatus(studentId, nextStatus)
+            }
+        }
+
+    suspend fun recordStudentOrfWpm(studentId: Long, wpm: Int) = withContext(Dispatchers.IO) {
+        studentProgressDao.updateOrfWpm(studentId, wpm.coerceIn(0, 200))
+    }
+
+    suspend fun deleteStudent(studentId: Long) = withContext(Dispatchers.IO) {
+        studentProgressDao.deleteById(studentId)
+    }
+
+    suspend fun markPulseSyncedToDiksha() = withContext(Dispatchers.IO) {
+        studentProgressDao.markAllSynced()
+    }
+
+    suspend fun buildDikshaSyncPayloadJson(): String = withContext(Dispatchers.IO) {
+        val students = studentProgressDao.getAllOnce()
+        val payload = mapOf(
+            "programme" to "PALASH MTB-MLE Jharkhand (NIPUN Bharat)",
+            "generated_offline_at" to System.currentTimeMillis(),
+            "student_count" to students.size,
+            "nipun_ready_students" to students.count {
+                it.hwStatus == "NIPUN_READY" && it.ecStatus == "NIPUN_READY" && it.ilStatus == "NIPUN_READY"
+            },
+            "avg_orf_wpm" to if (students.isEmpty()) 0 else students.map { it.lastOrfWpm }.average().toInt(),
+            "records" to students
+        )
+        gson.toJson(payload)
+    }
+
+    private fun defaultJharkhandStudents(): List<StudentProgressEntity> = listOf(
+        StudentProgressEntity(studentName = "Birsa Munda", avatarEmoji = "🦁", grade = 3, motherTongue = "unr", hwStatus = "NIPUN_READY", ecStatus = "NIPUN_READY", ilStatus = "DEVELOPING", lastOrfWpm = 62),
+        StudentProgressEntity(studentName = "Phulo Murmu", avatarEmoji = "🌺", grade = 2, motherTongue = "sat", hwStatus = "NIPUN_READY", ecStatus = "DEVELOPING", ilStatus = "NIPUN_READY", lastOrfWpm = 48),
+        StudentProgressEntity(studentName = "Sido Soren", avatarEmoji = "🦜", grade = 1, motherTongue = "sat", hwStatus = "DEVELOPING", ecStatus = "DEVELOPING", ilStatus = "NEEDS_SUPPORT", lastOrfWpm = 24),
+        StudentProgressEntity(studentName = "Baha Hansda", avatarEmoji = "🦋", grade = 0, motherTongue = "sat", hwStatus = "NIPUN_READY", ecStatus = "DEVELOPING", ilStatus = "DEVELOPING", lastOrfWpm = 14),
+        StudentProgressEntity(studentName = "Rohan Sinku", avatarEmoji = "🐘", grade = 3, motherTongue = "hoc", hwStatus = "NIPUN_READY", ecStatus = "DEVELOPING", ilStatus = "NIPUN_READY", lastOrfWpm = 58),
+        StudentProgressEntity(studentName = "Sita Tudu", avatarEmoji = "🌼", grade = 2, motherTongue = "hoc", hwStatus = "DEVELOPING", ecStatus = "NEEDS_SUPPORT", ilStatus = "DEVELOPING", lastOrfWpm = 31)
+    )
 
     suspend fun awardStars(delta: Int) = withContext(Dispatchers.IO) {
         if (delta > 0) profileDao.addStars(delta)

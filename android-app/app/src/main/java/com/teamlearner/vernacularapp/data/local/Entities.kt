@@ -152,3 +152,28 @@ data class CustomWordEntity(
     @ColumnInfo(name = "block_dialect") val blockDialect: String = "Local Block",
     @ColumnInfo(name = "updated_at_ms") val updatedAtMs: Long = System.currentTimeMillis()
 )
+
+/**
+ * Offline Oral Reading Fluency (ORF) & NIPUN Bharat 3-Goal Student Pulse Tracker:
+ * Tracks Balvatika..Class 3 students across Goal 1 (HW: Health & Wellbeing),
+ * Goal 2 (EC: Effective Communicators), Goal 3 (IL: Involved Learners),
+ * and Grade 3 Lakshya Oral Reading Fluency (60 WPM target).
+ */
+@Entity(
+    tableName = "student_progress",
+    indices = [Index(value = ["grade"]), Index(value = ["updated_at_ms"])]
+)
+data class StudentProgressEntity(
+    @PrimaryKey(autoGenerate = true)
+    @ColumnInfo(name = "student_id") val studentId: Long = 0L,
+    @ColumnInfo(name = "student_name") val studentName: String,
+    @ColumnInfo(name = "avatar_emoji") val avatarEmoji: String = "🧒",
+    @ColumnInfo(name = "grade") val grade: Int = 1, // 0 = Balvatika, 1..3 = Class 1..3
+    @ColumnInfo(name = "mother_tongue") val motherTongue: String = "sat",
+    @ColumnInfo(name = "hw_status") val hwStatus: String = "DEVELOPING", // NEEDS_SUPPORT | DEVELOPING | NIPUN_READY
+    @ColumnInfo(name = "ec_status") val ecStatus: String = "DEVELOPING",
+    @ColumnInfo(name = "il_status") val ilStatus: String = "DEVELOPING",
+    @ColumnInfo(name = "last_orf_wpm") val lastOrfWpm: Int = 0,
+    @ColumnInfo(name = "synced_to_diksha") val syncedToDiksha: Boolean = false,
+    @ColumnInfo(name = "updated_at_ms") val updatedAtMs: Long = System.currentTimeMillis()
+)

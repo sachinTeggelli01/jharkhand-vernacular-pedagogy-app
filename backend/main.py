@@ -5,9 +5,9 @@ import logging
 from contextlib import asynccontextmanager
 from typing import Any, List, Optional
 
-from fastapi import Depends, FastAPI, HTTPException, Query, status
+from fastapi import Depends, FastAPI, HTTPException, Query, Response, status
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import JSONResponse
+from fastapi.responses import HTMLResponse, JSONResponse
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
@@ -146,8 +146,58 @@ def _ensure_user(db: Session, user_id: int, mother_tongue: str = "hi", grade: in
 
 
 # ---------------------------------------------------------------------------
-# System & Supported Languages
+# System, Root Portal & Supported Languages
 # ---------------------------------------------------------------------------
+@app.get("/", response_class=HTMLResponse, include_in_schema=False)
+async def root_portal() -> str:
+    return r"""<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PALASH MTB-MLE — Jharkhand Vernacular Pedagogy API</title>
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;background:#FAF8F5;color:#1C1B1F;margin:0;padding:32px 16px}
+    .card{max-width:680px;margin:0 auto;background:#fff;border:1.5px solid #E2DDD5;border-radius:20px;padding:28px;box-shadow:0 6px 24px rgba(27,94,32,.08)}
+    h1{margin:0 0 8px;color:#1B5E20;font-size:24px}
+    p{color:#49454F;line-height:1.5}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:20px}
+    a.btn{display:block;text-decoration:none;padding:14px 16px;border-radius:14px;font-weight:700;text-align:center}
+    .primary{background:#D84315;color:#fff}
+    .green{background:#1B5E20;color:#fff}
+    .soft{background:#E8F5E9;color:#1B5E20;border:1px solid #C8E6C9}
+    .badge{display:inline-block;background:#E8F5E9;color:#1B5E20;padding:4px 10px;border-radius:99px;font-size:12px;font-weight:700;margin-bottom:10px}
+  </style>
+</head>
+<body>
+  <div class="card">
+    <span class="badge">SIH 2026 PS #26042 • Backend Live on Port 8000</span>
+    <h1>🌳 PALASH MTB-MLE — Jharkhand Vernacular Pedagogy</h1>
+    <p>Both services are running inside Docker! Open the <strong>Offline Classroom Web App</strong> on <strong>Port 8765</strong>, or explore the FastAPI endpoints below.</p>
+    <div class="grid">
+      <a id="classroomLink" class="btn primary" href="http://localhost:8765">🎙️ Open Classroom App (Port 8765)</a>
+      <a class="btn green" href="/docs">📘 Interactive API Docs (/docs)</a>
+      <a class="btn soft" href="/health">💚 Health Check (/health)</a>
+      <a class="btn soft" href="/api/v1/sync/pack/sat/3">📦 Santali Class 3 FLN Pack</a>
+    </div>
+  </div>
+  <script>
+    (function(){
+      var h = window.location.href;
+      var el = document.getElementById('classroomLink');
+      if (h.indexOf('-8000.') !== -1) { el.href = h.replace('-8000.', '-8765.').replace(/\/.*$/, '/'); }
+      else if (window.location.port === '8000') { el.href = window.location.protocol + '//' + window.location.hostname + ':8765/'; }
+    })();
+  </script>
+</body>
+</html>"""
+
+
+@app.get("/favicon.ico", include_in_schema=False)
+async def favicon() -> Response:
+    return Response(status_code=status.HTTP_204_NO_CONTENT)
+
+
 @app.get("/health")
 async def health() -> dict:
     return {
@@ -459,3 +509,82 @@ async def delete_flashcard(card_id: int, db: Session = Depends(get_db)) -> dict:
     db.delete(row)
     db.commit()
     return {"deleted": True, "card_id": card_id}
+
+
+# ---------------------------------------------------------------------------
+# Offline District Curriculum Sync Pack (SIH 2026 PS #26042)
+# ---------------------------------------------------------------------------
+@app.get("/sync/pack/{target_lang}/{grade}")
+@app.get("/api/v1/sync/pack/{target_lang}/{grade}")
+async def get_offline_sync_pack(target_lang: str, grade: int) -> dict:
+    """Return a versioned, offline-cacheable FLN JSON pack for Santhali/Ho/Mundari."""
+    lang_code = target_lang.strip().lower()
+    if lang_code not in {"sat", "hoc", "unr", "hi"}:
+        raise HTTPException(
+            status_code=status.HTTP_400_BAD_REQUEST,
+            detail="target_lang must be one of: sat, hoc, unr, hi",
+        )
+    if grade < 0 or grade > 5:
+        raise HTTPException(
+            status_code=status.HTTP_400_BAD_REQUEST,
+            detail="grade must be between 0 (Balvatika) and 5",
+        )
+
+    from pathlib import Path
+
+    repo_root = Path(__file__).resolve().parent.parent
+    seed_path = repo_root / "datasets" / "palash_fln_seed.json"
+    corpus_path = repo_root / "datasets" / "sample_fln_corpus.json"
+    records: List[dict] = []
+    nipun_templates: List[dict] = []
+
+    if seed_path.exists():
+        data = json.loads(seed_path.read_text(encoding="utf-8"))
+        nipun_templates = data.get("nipun_worksheet_templates", [])
+        for rec in data.get("phrases", []):
+            if rec.get("grade", 0) <= grade:
+                records.append(
+                    {
+                        "id": rec["id"],
+                        "grade": rec["grade"],
+                        "nipun_goal": rec.get("goal", "EC"),
+                        "category": rec.get("category", "classroom"),
+                        "source_hi": rec["hi"],
+                        "source_en": rec["en"],
+                        "target_native": rec.get(f"{lang_code}_olchiki")
+                        or rec.get(f"{lang_code}_deva")
+                        or rec["hi"],
+                        "target_devanagari": rec.get(f"{lang_code}_deva") or rec["hi"],
+                    }
+                )
+    elif corpus_path.exists():
+        data = json.loads(corpus_path.read_text(encoding="utf-8"))
+        for rec in data.get("records", []):
+            if rec.get("grade", 1) <= grade:
+                records.append(
+                    {
+                        "id": rec["id"],
+                        "grade": rec["grade"],
+                        "nipun_goal": "EC",
+                        "category": rec["domain"],
+                        "source_hi": rec["hi"],
+                        "source_en": rec["en"],
+                        "target_native": rec.get(f"{lang_code}_olchiki")
+                        or rec.get(f"{lang_code}_warang")
+                        or rec.get(f"{lang_code}_deva")
+                        or rec["hi"],
+                        "target_devanagari": rec.get(f"{lang_code}_deva") or rec["hi"],
+                    }
+                )
+
+    return {
+        "pack_version": "2026.2.0",
+        "programme": "PALASH MTB-MLE Jharkhand (NIPUN Bharat)",
+        "target_lang": lang_code,
+        "grade": grade,
+        "grade_label": "Balvatika" if grade == 0 else f"Class {grade}",
+        "offline_ready": True,
+        "item_count": len(records),
+        "items": records,
+        "nipun_worksheet_templates": nipun_templates,
+    }

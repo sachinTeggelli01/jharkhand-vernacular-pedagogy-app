@@ -31,9 +31,10 @@ class AppTypeConverters {
         WorksheetEntity::class,
         FlashcardEntity::class,
         LexiconEntryEntity::class,
-        CustomWordEntity::class
+        CustomWordEntity::class,
+        StudentProgressEntity::class
     ],
-    version = 2,
+    version = 3,
     exportSchema = false
 )
 @TypeConverters(AppTypeConverters::class)
@@ -45,6 +46,7 @@ abstract class AppDatabase : RoomDatabase() {
     abstract fun flashcardDao(): FlashcardDao
     abstract fun lexiconDao(): LexiconDao
     abstract fun customWordDao(): CustomWordDao
+    abstract fun studentProgressDao(): StudentProgressDao
 
     companion object {
         @Volatile

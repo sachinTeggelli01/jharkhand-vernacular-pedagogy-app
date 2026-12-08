@@ -10,6 +10,9 @@ import com.teamlearner.vernacularapp.model.DifficultyLevel
 import com.teamlearner.vernacularapp.model.JharkhandPackTemplate
 import com.teamlearner.vernacularapp.model.SupportedLanguage
 import com.teamlearner.vernacularapp.model.TribalScriptMode
+import com.teamlearner.vernacularapp.util.DeviceRamMonitor
+import com.teamlearner.vernacularapp.util.NetworkStatusMonitor
+import com.teamlearner.vernacularapp.util.RamSnapshot
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
@@ -25,7 +28,9 @@ data class HomeUiState(
     val masteredCards: Int = 0,
     val isSlowTts: Boolean = false,
     val isLaunchingPackId: String? = null,
-    val isInitialized: Boolean = false
+    val isInitialized: Boolean = false,
+    val isOnline: Boolean = false,
+    val ramSnapshot: RamSnapshot = RamSnapshot()
 ) {
     val sourceLanguage: SupportedLanguage get() = SupportedLanguage.fromCode(profile.sourceLang)
     val targetLanguage: SupportedLanguage get() = SupportedLanguage.fromCode(profile.motherTongue)
@@ -37,6 +42,8 @@ data class HomeUiState(
 class HomeViewModel(application: Application) : AndroidViewModel(application) {
 
     private val repository = OfflineRepository.getInstance(application)
+    private val ramMonitor = DeviceRamMonitor(application)
+    private val networkMonitor = NetworkStatusMonitor(application)
 
     private val _bundledPacks = MutableStateFlow<List<JharkhandPackTemplate>>(emptyList())
     private val _downloadedCodes = MutableStateFlow<Set<String>>(emptySet())
@@ -59,8 +66,14 @@ class HomeViewModel(application: Application) : AndroidViewModel(application) {
             _isInitialized
         ) { packs, codes, launching, ready ->
             Quad(packs, codes, launching, ready)
+        },
+        combine(
+            networkMonitor.observeIsOnline(),
+            ramMonitor.observeRam()
+        ) { online, ram ->
+            Pair(online, ram)
         }
-    ) { a, b ->
+    ) { a, b, telemetry ->
         HomeUiState(
             profile = a.v1 ?: UserProfileEntity(),
             recentWorksheets = a.v2,
@@ -69,7 +82,9 @@ class HomeViewModel(application: Application) : AndroidViewModel(application) {
             bundledPacks = b.v1,
             downloadedLangCodes = b.v2,
             isLaunchingPackId = b.v3,
-            isInitialized = b.v4
+            isInitialized = b.v4,
+            isOnline = telemetry.first,
+            ramSnapshot = telemetry.second
         )
     }.stateIn(
         scope = viewModelScope,
@@ -126,6 +141,10 @@ class HomeViewModel(application: Application) : AndroidViewModel(application) {
     fun toggleRoleMode() {
         val nextRole = if (uiState.value.isTeacherMode) "student" else "teacher"
         viewModelScope.launch { repository.updateRole(nextRole) }
+    }
+
+    fun selectGrade(grade: Int) {
+        viewModelScope.launch { repository.updateGrade(grade.coerceIn(0, 5)) }
     }
 
     fun toggleTtsSpeed() = repository.ttsManager.toggleSlowMode()

@@ -247,19 +247,48 @@ fun WorksheetCreatorScreen(
                 border = BorderStroke(1.dp, SoftBorder)
             ) {
                 Column(modifier = Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                    Text(text = "Class / Grade", style = MaterialTheme.typography.titleSmall, color = InkPrimary)
+                    Text(text = "NIPUN Bharat 3 Developmental Goals (HW / EC / IL) & Lakshya", style = MaterialTheme.typography.titleSmall, color = DeepForestTeal)
                     FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                        (1..5).forEach { g ->
+                        val flnTags = listOf(
+                            Triple("HW • Goal 1", "Health & Wellbeing (स्वास्थ्य)", "हाथ धोना, साफ पानी, भोजन, आँख, कान, नाक और स्वस्थ शरीर"),
+                            Triple("EC • Goal 2", "Effective Comm. (60 WPM)", "नमस्ते, माता, पिता, घर, स्कूल, किताब और कहानी पढ़ना"),
+                            Triple("IL • Goal 3", "Involved Learners (1–9,999)", "एक, दो, तीन, पाँच, दस, बीस, सौ और हज़ार गिनती"),
+                            Triple("EVS • FLN", "Jharkhand Forest & Water", "जंगल, साल पेड़, फूल, नदी, बारिश, सूरज, चाँद और पक्षी")
+                        )
+                        flnTags.forEach { (code, label, seedPrompt) ->
+                            val isSelected = state.inputText.contains(seedPrompt.take(8))
+                            Surface(
+                                modifier = Modifier
+                                    .clip(RoundedCornerShape(16.dp))
+                                    .clickable { viewModel.onInputTextChanged(seedPrompt) },
+                                shape = RoundedCornerShape(16.dp),
+                                color = if (isSelected) DeepForestTeal else GoldenSand,
+                                border = BorderStroke(1.dp, if (isSelected) DeepForestTeal else MarigoldSun)
+                            ) {
+                                Text(
+                                    text = "$code • $label",
+                                    modifier = Modifier.padding(horizontal = 11.dp, vertical = 7.dp),
+                                    style = MaterialTheme.typography.labelMedium,
+                                    fontWeight = FontWeight.Bold,
+                                    color = if (isSelected) CrispWhite else InkPrimary
+                                )
+                            }
+                        }
+                    }
+
+                    Text(text = "Multi-Grade Classroom (Balvatika – Class 5)", style = MaterialTheme.typography.titleSmall, color = InkPrimary)
+                    FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                        (0..5).forEach { g ->
                             val active = g == state.grade
                             Surface(
                                 modifier = Modifier
                                     .clip(RoundedCornerShape(16.dp))
-                                    .clickable { viewModel.setGrade(g) },
+                                    .clickable { viewModel.setGrade(if (g == 0) 1 else g) },
                                 shape = RoundedCornerShape(16.dp),
                                 color = if (active) DeepForestTeal else TealContainer
                             ) {
                                 Text(
-                                    text = "Class $g",
+                                    text = if (g == 0) "Balvatika" else "Class $g",
                                     modifier = Modifier.padding(horizontal = 14.dp, vertical = 9.dp),
                                     style = MaterialTheme.typography.labelLarge,
                                     color = if (active) CrispWhite else DeepForestTeal

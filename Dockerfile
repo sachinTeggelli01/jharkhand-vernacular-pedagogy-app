@@ -25,6 +25,7 @@ RUN pip install --no-cache-dir --upgrade pip \
 # Copy project modules & offline Jharkhand datasets
 COPY README.md /app/README.md
 COPY backend/ /app/backend/
+COPY datasets/ /app/datasets/
 COPY ml-pipeline/ /app/ml-pipeline/
 COPY simulator/ /app/simulator/
 COPY tests/ /app/tests/

@@ -32,6 +32,9 @@ interface UserProfileDao {
 
     @Query("UPDATE user_profiles SET streak_days = :streak, last_active_day = :day WHERE user_id = 1")
     suspend fun updateStreak(streak: Int, day: String)
+
+    @Query("UPDATE user_profiles SET grade = :grade WHERE user_id = 1")
+    suspend fun updateGrade(grade: Int)
 }
 
 @Dao
@@ -139,4 +142,41 @@ interface CustomWordDao {
 
     @Query("DELETE FROM custom_village_words WHERE word_id = :wordId")
     suspend fun deleteById(wordId: Long)
+}
+
+@Dao
+interface StudentProgressDao {
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun upsert(student: StudentProgressEntity): Long
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun upsertAll(students: List<StudentProgressEntity>)
+
+    @Query("SELECT COUNT(*) FROM student_progress")
+    suspend fun count(): Int
+
+    @Query("SELECT * FROM student_progress ORDER BY grade ASC, student_name ASC")
+    fun observeAll(): Flow<List<StudentProgressEntity>>
+
+    @Query("SELECT * FROM student_progress ORDER BY grade ASC, student_name ASC")
+    suspend fun getAllOnce(): List<StudentProgressEntity>
+
+    @Query("UPDATE student_progress SET hw_status = :status, synced_to_diksha = 0, updated_at_ms = :now WHERE student_id = :id")
+    suspend fun updateHwStatus(id: Long, status: String, now: Long = System.currentTimeMillis())
+
+    @Query("UPDATE student_progress SET ec_status = :status, synced_to_diksha = 0, updated_at_ms = :now WHERE student_id = :id")
+    suspend fun updateEcStatus(id: Long, status: String, now: Long = System.currentTimeMillis())
+
+    @Query("UPDATE student_progress SET il_status = :status, synced_to_diksha = 0, updated_at_ms = :now WHERE student_id = :id")
+    suspend fun updateIlStatus(id: Long, status: String, now: Long = System.currentTimeMillis())
+
+    @Query("UPDATE student_progress SET last_orf_wpm = :wpm, synced_to_diksha = 0, updated_at_ms = :now WHERE student_id = :id")
+    suspend fun updateOrfWpm(id: Long, wpm: Int, now: Long = System.currentTimeMillis())
+
+    @Query("UPDATE student_progress SET synced_to_diksha = 1 WHERE synced_to_diksha = 0")
+    suspend fun markAllSynced()
+
+    @Query("DELETE FROM student_progress WHERE student_id = :id")
+    suspend fun deleteById(id: Long)
 }

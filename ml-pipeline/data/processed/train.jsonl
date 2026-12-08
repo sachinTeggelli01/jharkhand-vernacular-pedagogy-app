@@ -1,0 +1,1319 @@
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "नमस्ते", "tgt_text": "ᱡᱚᱦᱟᱨ", "nipun_code": "FLN-L1.1", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "नमस्ते", "tgt_text": "जोहार", "nipun_code": "FLN-L1.1", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "नमस्ते", "tgt_text": "जोहार", "nipun_code": "FLN-L1.1", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "नमस्ते", "tgt_text": "जोहार", "nipun_code": "FLN-L1.1", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "सुप्रभात", "tgt_text": "ᱥᱮᱛᱟᱠ ᱡᱚᱦᱟᱨ", "nipun_code": "FLN-L1.1", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "सुप्रभात", "tgt_text": "सेताक् जोहार", "nipun_code": "FLN-L1.1", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "सुप्रभात", "tgt_text": "सेताः जोहार", "nipun_code": "FLN-L1.1", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "सुप्रभात", "tgt_text": "सेताः जोहार", "nipun_code": "FLN-L1.1", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "तुम कैसे हो?", "tgt_text": "ᱪᱮᱫ ᱞᱮᱠᱟ ᱢᱮᱱᱟᱢᱟ?", "nipun_code": "FLN-L1.1", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "तुम कैसे हो?", "tgt_text": "चेत् लेका मेनामा?", "nipun_code": "FLN-L1.1", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "तुम कैसे हो?", "tgt_text": "चिका लेका मेनामा?", "nipun_code": "FLN-L1.1", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "तुम कैसे हो?", "tgt_text": "चिका लेका मेनामा?", "nipun_code": "FLN-L1.1", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "मैं ठीक हूँ", "tgt_text": "ᱤᱧ ᱱᱟᱯᱟᱭ ᱜᱮ ᱢᱮᱱᱟᱧᱟ", "nipun_code": "FLN-L1.1", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "मैं ठीक हूँ", "tgt_text": "इञ नापाय गे मेनाञा", "nipun_code": "FLN-L1.1", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "मैं ठीक हूँ", "tgt_text": "अइङ बुगिन गे मेनाइङा", "nipun_code": "FLN-L1.1", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "मैं ठीक हूँ", "tgt_text": "अइङ बुगिन गे मेनाइङा", "nipun_code": "FLN-L1.1", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "तुम्हारा नाम क्या है?", "tgt_text": "ᱟᱢᱟᱠ ᱧᱩᱛᱩᱢ ᱪᱮᱫ ᱠᱟᱱᱟ?", "nipun_code": "FLN-L1.1", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "तुम्हारा नाम क्या है?", "tgt_text": "आमाक् ञुतुम चेत् काना?", "nipun_code": "FLN-L1.1", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "तुम्हारा नाम क्या है?", "tgt_text": "अमाः नुतुम चिकानाः?", "nipun_code": "FLN-L1.1", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "तुम्हारा नाम क्या है?", "tgt_text": "अमाः नुतुम चिकानाः?", "nipun_code": "FLN-L1.1", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "बैठ जाओ", "tgt_text": "ᱫᱩᱲᱩᱵ ᱢᱮ", "nipun_code": "FLN-L1.2", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "बैठ जाओ", "tgt_text": "दुड़ुब मे", "nipun_code": "FLN-L1.2", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "बैठ जाओ", "tgt_text": "दुब मे", "nipun_code": "FLN-L1.2", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "बैठ जाओ", "tgt_text": "दुब मे", "nipun_code": "FLN-L1.2", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "खड़े हो जाओ", "tgt_text": "ᱛᱤᱝᱜᱩᱱ ᱢᱮ", "nipun_code": "FLN-L1.2", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "खड़े हो जाओ", "tgt_text": "तिंगुन मे", "nipun_code": "FLN-L1.2", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "खड़े हो जाओ", "tgt_text": "तिंगुन मे", "nipun_code": "FLN-L1.2", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "खड़े हो जाओ", "tgt_text": "तिंगुन मे", "nipun_code": "FLN-L1.2", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "ध्यान से सुनो", "tgt_text": "ᱢᱚᱱᱮ ᱞᱟᱜᱟᱣ ᱠᱟᱛᱮ ᱟᱸᱡᱚᱢ ᱢᱮ", "nipun_code": "FLN-L1.2", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "ध्यान से सुनो", "tgt_text": "मोने लागाव काते आंजोम मे", "nipun_code": "FLN-L1.2", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "ध्यान से सुनो", "tgt_text": "बुगिन ते आयुम मे", "nipun_code": "FLN-L1.2", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "ध्यान से सुनो", "tgt_text": "बुगिन ते आयुम मे", "nipun_code": "FLN-L1.2", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "अपनी किताब खोलो", "tgt_text": "ᱟᱢᱟᱜ ᱯᱚᱛᱚᱵ ᱡᱷᱤᱡ ᱢᱮ", "nipun_code": "FLN-L2.1", "grade": "2"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "अपनी किताब खोलो", "tgt_text": "आमाग पोतोब झिज मे", "nipun_code": "FLN-L2.1", "grade": "2"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "अपनी किताब खोलो", "tgt_text": "अमाः पुति नि मे", "nipun_code": "FLN-L2.1", "grade": "2"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "अपनी किताब खोलो", "tgt_text": "अमाः पुति नि मे", "nipun_code": "FLN-L2.1", "grade": "2"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "कॉपी में लिखो", "tgt_text": "ᱠᱷᱟᱛᱟ ᱨᱮ ᱚᱞ ᱢᱮ", "nipun_code": "FLN-L2.2", "grade": "2"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "कॉपी में लिखो", "tgt_text": "खाता रे ओल मे", "nipun_code": "FLN-L2.2", "grade": "2"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "कॉपी में लिखो", "tgt_text": "कॉपी रे ओल मे", "nipun_code": "FLN-L2.2", "grade": "2"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "कॉपी में लिखो", "tgt_text": "कॉपी रे ओल मे", "nipun_code": "FLN-L2.2", "grade": "2"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "मेरे बाद दोहराओ", "tgt_text": "ᱤᱧ ᱛᱟᱭᱚᱢ ᱛᱮ ᱨᱚᱲ ᱢᱮ", "nipun_code": "FLN-L1.3", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "मेरे बाद दोहराओ", "tgt_text": "इञ तायोम ते रोड़ मे", "nipun_code": "FLN-L1.3", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "मेरे बाद दोहराओ", "tgt_text": "अइङ तायोम ते काजि मे", "nipun_code": "FLN-L1.3", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "मेरे बाद दोहराओ", "tgt_text": "अइङ तायोम ते काजि मे", "nipun_code": "FLN-L1.3", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "बहुत अच्छा शाबाश", "tgt_text": "ᱟᱹᱰᱤ ᱱᱟᱯᱟᱭ ᱥᱟᱨᱦᱟᱣ", "nipun_code": "FLN-L2.3", "grade": "2"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "बहुत अच्छा शाबाश", "tgt_text": "अड़ि नापाय सारहाव", "nipun_code": "FLN-L2.3", "grade": "2"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "बहुत अच्छा शाबाश", "tgt_text": "एसु बुगिन", "nipun_code": "FLN-L2.3", "grade": "2"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "बहुत अच्छा शाबाश", "tgt_text": "एसु बुगिन", "nipun_code": "FLN-L2.3", "grade": "2"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "माता / माँ", "tgt_text": "ᱟᱭᱳ", "nipun_code": "FLN-L1.1", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "माता / माँ", "tgt_text": "आयो", "nipun_code": "FLN-L1.1", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "माता / माँ", "tgt_text": "एंगा", "nipun_code": "FLN-L1.1", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "माता / माँ", "tgt_text": "एंगा", "nipun_code": "FLN-L1.1", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "पिता / बाप", "tgt_text": "ᱵᱟᱵᱟ", "nipun_code": "FLN-L1.1", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "पिता / बाप", "tgt_text": "बाबा", "nipun_code": "FLN-L1.1", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "पिता / बाप", "tgt_text": "अपु", "nipun_code": "FLN-L1.1", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "पिता / बाप", "tgt_text": "अपु", "nipun_code": "FLN-L1.1", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "पानी", "tgt_text": "ᱫᱟᱜ", "nipun_code": "FLN-E1.1", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "पानी", "tgt_text": "दाक्", "nipun_code": "FLN-E1.1", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "पानी", "tgt_text": "दाअ्", "nipun_code": "FLN-E1.1", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "पानी", "tgt_text": "दाअ्", "nipun_code": "FLN-E1.1", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "जंगल", "tgt_text": "ᱵᱤᱨ", "nipun_code": "FLN-E1.1", "grade": "2"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "जंगल", "tgt_text": "बीर", "nipun_code": "FLN-E1.1", "grade": "2"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "जंगल", "tgt_text": "बिर", "nipun_code": "FLN-E1.1", "grade": "2"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "जंगल", "tgt_text": "बिर", "nipun_code": "FLN-E1.1", "grade": "2"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "पेड़", "tgt_text": "ᱫᱟᱨᱮ", "nipun_code": "FLN-E1.1", "grade": "2"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "पेड़", "tgt_text": "दारे", "nipun_code": "FLN-E1.1", "grade": "2"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "पेड़", "tgt_text": "दारु", "nipun_code": "FLN-E1.1", "grade": "2"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "पेड़", "tgt_text": "दारु", "nipun_code": "FLN-E1.1", "grade": "2"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "सूरज", "tgt_text": "ᱥᱤᱸᱜᱤ", "nipun_code": "FLN-E1.2", "grade": "2"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "सूरज", "tgt_text": "सिंगी", "nipun_code": "FLN-E1.2", "grade": "2"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "सूरज", "tgt_text": "सिंगी", "nipun_code": "FLN-E1.2", "grade": "2"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "सूरज", "tgt_text": "सिंगी", "nipun_code": "FLN-E1.2", "grade": "2"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "चाँद", "tgt_text": "ᱪᱟᱸᱫᱚ", "nipun_code": "FLN-E1.2", "grade": "2"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "चाँद", "tgt_text": "चाँदो", "nipun_code": "FLN-E1.2", "grade": "2"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "चाँद", "tgt_text": "चंदु", "nipun_code": "FLN-E1.2", "grade": "2"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "चाँद", "tgt_text": "चंदु", "nipun_code": "FLN-E1.2", "grade": "2"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "नदी", "tgt_text": "ᱜᱟᱰᱟ", "nipun_code": "FLN-E2.1", "grade": "3"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "नदी", "tgt_text": "गाड़ा", "nipun_code": "FLN-E2.1", "grade": "3"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "नदी", "tgt_text": "गाड़ा", "nipun_code": "FLN-E2.1", "grade": "3"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "नदी", "tgt_text": "गाड़ा", "nipun_code": "FLN-E2.1", "grade": "3"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "एक", "tgt_text": "ᱢᱤᱫ", "nipun_code": "FLN-N1.1", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "एक", "tgt_text": "मित्", "nipun_code": "FLN-N1.1", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "एक", "tgt_text": "मियाद", "nipun_code": "FLN-N1.1", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "एक", "tgt_text": "मियाद", "nipun_code": "FLN-N1.1", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "दो", "tgt_text": "ᱵᱟᱨ", "nipun_code": "FLN-N1.1", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "दो", "tgt_text": "बार", "nipun_code": "FLN-N1.1", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "दो", "tgt_text": "बारिया", "nipun_code": "FLN-N1.1", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "दो", "tgt_text": "बारिया", "nipun_code": "FLN-N1.1", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "तीन", "tgt_text": "ᱯᱮ", "nipun_code": "FLN-N1.1", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "तीन", "tgt_text": "पे", "nipun_code": "FLN-N1.1", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "तीन", "tgt_text": "अपिया", "nipun_code": "FLN-N1.1", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "तीन", "tgt_text": "अपिया", "nipun_code": "FLN-N1.1", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "पाँच", "tgt_text": "ᱢᱚᱬᱮ", "nipun_code": "FLN-N1.1", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "पाँच", "tgt_text": "मोणे", "nipun_code": "FLN-N1.1", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "पाँच", "tgt_text": "मोनेया", "nipun_code": "FLN-N1.1", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "पाँच", "tgt_text": "मोनेया", "nipun_code": "FLN-N1.1", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "चलो गिनती करते हैं", "tgt_text": "ᱫᱮᱞᱟ ᱞᱮᱠᱷᱟ ᱵᱚᱱ ᱪᱮᱫᱟ", "nipun_code": "FLN-N2.1", "grade": "3"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "चलो गिनती करते हैं", "tgt_text": "देला लेखा बोन चेदा", "nipun_code": "FLN-N2.1", "grade": "3"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "चलो गिनती करते हैं", "tgt_text": "दोला लेखा बु इतुन", "nipun_code": "FLN-N2.1", "grade": "3"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "चलो गिनती करते हैं", "tgt_text": "दोला लेखा बु इतुन", "nipun_code": "FLN-N2.1", "grade": "3"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "पेड़", "tgt_text": "दरु", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "पेड़", "tgt_text": "दरु", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "पौधा", "tgt_text": "ᱫᱟᱨᱮ ᱦᱚᱯᱚᱱ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "पौधा", "tgt_text": "दारे होपोन", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "पौधा", "tgt_text": "दरु होन", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "पौधा", "tgt_text": "रोपा दरु", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "जंगल", "tgt_text": "बीर", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "जंगल", "tgt_text": "बीर", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "सरना", "tgt_text": "ᱡᱟᱦᱮᱨ ᱛᱷᱟᱱ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "सरना", "tgt_text": "जाहेर थान", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "सरना", "tgt_text": "सरना", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "सरना", "tgt_text": "सरना", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "साल का पेड़", "tgt_text": "ᱥᱟᱨᱡᱚᱢ ᱫᱟᱨᱮ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "साल का पेड़", "tgt_text": "सरजोम दारे", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "साल का पेड़", "tgt_text": "सरजोम दरु", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "साल का पेड़", "tgt_text": "सरजोम दरु", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "महुआ", "tgt_text": "ᱢᱟᱛᱠᱚᱢ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "महुआ", "tgt_text": "मात्कोम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "महुआ", "tgt_text": "मदकम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "महुआ", "tgt_text": "मदकम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "पत्ती", "tgt_text": "ᱥᱟᱠᱟᱢ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "पत्ती", "tgt_text": "साकाम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "पत्ती", "tgt_text": "सकम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "पत्ती", "tgt_text": "सकम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "फूल", "tgt_text": "ᱵᱟᱦᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "फूल", "tgt_text": "बाहा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "फूल", "tgt_text": "बा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "फूल", "tgt_text": "बा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "फल", "tgt_text": "ᱡᱚ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "फल", "tgt_text": "जो", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "फल", "tgt_text": "जो", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "फल", "tgt_text": "जो", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "जड़", "tgt_text": "ᱨᱮᱦᱮᱫ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "जड़", "tgt_text": "रेहेत्", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "जड़", "tgt_text": "रेद", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "जड़", "tgt_text": "रेद", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "डाली", "tgt_text": "ᱫᱟᱨ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "डाली", "tgt_text": "डार", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "डाली", "tgt_text": "कोतो", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "डाली", "tgt_text": "कोतो", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "बीज", "tgt_text": "ᱡᱟᱝ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "बीज", "tgt_text": "जां", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "बीज", "tgt_text": "जंग", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "बीज", "tgt_text": "जंग", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "घास", "tgt_text": "ᱜᱷᱟᱥ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "घास", "tgt_text": "घाँस", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "घास", "tgt_text": "तसद", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "घास", "tgt_text": "तसद", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "कांटा", "tgt_text": "ᱡᱟᱱᱩᱢ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "कांटा", "tgt_text": "जानुम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "कांटा", "tgt_text": "जानुम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "कांटा", "tgt_text": "जानुम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "छाल", "tgt_text": "ᱵᱟᱠᱞᱟᱠ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "छाल", "tgt_text": "बकलाक्", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "छाल", "tgt_text": "बकलाः", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "छाल", "tgt_text": "बकलाः", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "सूरज", "tgt_text": "ᱥᱤᱝᱤ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "धूप", "tgt_text": "ᱥᱤᱛᱩᱝ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "धूप", "tgt_text": "सितुङ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "धूप", "tgt_text": "जेते", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "धूप", "tgt_text": "जेते", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "चाँद", "tgt_text": "ᱪᱟᱱᱫᱚ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "चाँद", "tgt_text": "चांदो", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "तारा", "tgt_text": "ᱤᱯᱤᱞ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "तारा", "tgt_text": "इपिल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "तारा", "tgt_text": "इपिल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "तारा", "tgt_text": "इपिल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "आकाश", "tgt_text": "ᱥᱮᱨᱢᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "आकाश", "tgt_text": "सेरमा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "आकाश", "tgt_text": "सिरमा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "आकाश", "tgt_text": "सिरमा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "बादल", "tgt_text": "ᱨᱤᱢᱤᱞ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "बादल", "tgt_text": "रिमिल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "बादल", "tgt_text": "रिमिल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "बादल", "tgt_text": "रिमिल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "बारिश", "tgt_text": "ᱡᱟᱯᱩᱫ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "बारिश", "tgt_text": "जापुद्", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "बारिश", "tgt_text": "गामा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "बारिश", "tgt_text": "गामा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "इंद्रधनुष", "tgt_text": "ᱞᱤᱛᱟ ᱟᱠ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "इंद्रधनुष", "tgt_text": "लिता आक्", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "इंद्रधनुष", "tgt_text": "लुइया", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "इंद्रधनुष", "tgt_text": "बोंगा कोरोम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "हवा", "tgt_text": "ᱦᱚᱭ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "हवा", "tgt_text": "होय", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "हवा", "tgt_text": "होयो", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "हवा", "tgt_text": "होयो", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "तूफान", "tgt_text": "ᱵᱟᱨᱫᱚᱭ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "तूफान", "tgt_text": "बारदोय", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "तूफान", "tgt_text": "होयो गमा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "तूफान", "tgt_text": "होयो दुदुगर", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "बिजली", "tgt_text": "ᱵᱤᱡᱞᱤ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "बिजली", "tgt_text": "बिजली", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "बिजली", "tgt_text": "हिचिर", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "बिजली", "tgt_text": "हिचिर", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "गरज", "tgt_text": "ᱦᱩᱫᱩᱨ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "गरज", "tgt_text": "हुडुर", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "गरज", "tgt_text": "हुदुर", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "गरज", "tgt_text": "हुदुर", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "नदी", "tgt_text": "ᱜᱟᱫᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "तालाब", "tgt_text": "ᱟᱦᱟᱨ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "तालाब", "tgt_text": "आहार", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "तालाब", "tgt_text": "बंधा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "तालाब", "tgt_text": "पुखरी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "कुआँ", "tgt_text": "ᱠᱩᱤ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "कुआँ", "tgt_text": "कुँइ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "कुआँ", "tgt_text": "कुआँ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "कुआँ", "tgt_text": "दाड़ी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "झरना", "tgt_text": "ᱡᱷᱟᱨᱱᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "झरना", "tgt_text": "झारना", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "झरना", "tgt_text": "गाड़ा होन", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "झरना", "tgt_text": "लोर", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "पहाड़", "tgt_text": "ᱵᱩᱨᱩ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "पहाड़", "tgt_text": "बुरु", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "पहाड़", "tgt_text": "बुरु", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "पहाड़", "tgt_text": "बुरु", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "पृथ्वी", "tgt_text": "ᱫᱷᱟᱨᱛᱤ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "पृथ्वी", "tgt_text": "धरती", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "पृथ्वी", "tgt_text": "ओते दिसुम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "पृथ्वी", "tgt_text": "ओते दिसुम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "मिट्टी", "tgt_text": "ᱦᱟᱥᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "मिट्टी", "tgt_text": "हासा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "मिट्टी", "tgt_text": "हसा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "मिट्टी", "tgt_text": "हसा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "पत्थर", "tgt_text": "ᱫᱷᱤᱨᱤ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "पत्थर", "tgt_text": "धिरी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "पत्थर", "tgt_text": "दिरी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "पत्थर", "tgt_text": "दिरी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "रेत", "tgt_text": "ᱜᱤᱛᱤᱞ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "रेत", "tgt_text": "गितिल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "रेत", "tgt_text": "गितिल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "रेत", "tgt_text": "गितिल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "आग", "tgt_text": "ᱥᱮᱝᱮᱞ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "आग", "tgt_text": "सेंगेल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "आग", "tgt_text": "सेंगेल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "आग", "tgt_text": "सेंगेल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "धुआँ", "tgt_text": "ᱫᱷᱩᱣᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "धुआँ", "tgt_text": "धुँवा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "धुआँ", "tgt_text": "सुकुल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "धुआँ", "tgt_text": "सुकुल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "छाया", "tgt_text": "ᱩᱢᱩᱞ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "छाया", "tgt_text": "उमुल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "छाया", "tgt_text": "उमुल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "छाया", "tgt_text": "उमुल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "प्रकाश", "tgt_text": "ᱢᱟᱨᱥᱟᱞ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "प्रकाश", "tgt_text": "मारसाल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "प्रकाश", "tgt_text": "मरसल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "प्रकाश", "tgt_text": "मरसल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "अंधेरा", "tgt_text": "ᱧᱩᱛ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "अंधेरा", "tgt_text": "ञुत", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "अंधेरा", "tgt_text": "नुबाः", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "अंधेरा", "tgt_text": "नुबाः", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "कीचड़", "tgt_text": "ᱞᱚᱥᱚᱫ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "कीचड़", "tgt_text": "लोसोत्", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "कीचड़", "tgt_text": "लोसोद", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "कीचड़", "tgt_text": "लोसोद", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "बाँस", "tgt_text": "ᱢᱟᱫ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "बाँस", "tgt_text": "मात्", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "बाँस", "tgt_text": "माद", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "बाँस", "tgt_text": "माद", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "बरगद", "tgt_text": "ᱵᱟᱨᱮ ᱫᱟᱨᱮ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "बरगद", "tgt_text": "बाड़े दारे", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "बरगद", "tgt_text": "बाड़ी दरु", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "बरगद", "tgt_text": "बाड़ी दरु", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "नीम", "tgt_text": "ᱱᱤᱢ ᱫᱟᱨᱮ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "नीम", "tgt_text": "निम दारे", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "नीम", "tgt_text": "निम दरु", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "नीम", "tgt_text": "निम दरु", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "लकड़ी", "tgt_text": "ᱥᱟᱦᱟᱱ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "लकड़ी", "tgt_text": "साहान", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "लकड़ी", "tgt_text": "सान", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "लकड़ी", "tgt_text": "सान", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "बगीचा", "tgt_text": "ᱵᱟᱜᱟᱱ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "बगीचा", "tgt_text": "बागान", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "बगीचा", "tgt_text": "बगान", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "बगीचा", "tgt_text": "बगान", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "जानवर", "tgt_text": "ᱡᱟᱱᱣᱟᱨ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "जानवर", "tgt_text": "जानवार", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "जानवर", "tgt_text": "जंतु", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "जानवर", "tgt_text": "जानवर", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "पक्षी", "tgt_text": "ᱪᱮᱱᱮ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "पक्षी", "tgt_text": "चेणे", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "पक्षी", "tgt_text": "ओए", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "पक्षी", "tgt_text": "ओरे", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "मछली", "tgt_text": "ᱦᱟᱠᱩ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "मछली", "tgt_text": "हाकू", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "मछली", "tgt_text": "हाकु", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "मछली", "tgt_text": "हाकु", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "गाय", "tgt_text": "ᱜᱟᱭ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "गाय", "tgt_text": "गाय", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "गाय", "tgt_text": "उरिः", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "गाय", "tgt_text": "उरिः", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "बैल", "tgt_text": "ᱫᱟᱝᱨᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "बैल", "tgt_text": "डांगरा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "बैल", "tgt_text": "हाड़ा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "बैल", "tgt_text": "हाड़ा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "भैंस", "tgt_text": "ᱠᱟᱫᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "भैंस", "tgt_text": "काड़ा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "भैंस", "tgt_text": "किड़ा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "भैंस", "tgt_text": "काड़ा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "बकरी", "tgt_text": "ᱢᱮᱨᱚᱢ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "बकरी", "tgt_text": "मेरोम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "बकरी", "tgt_text": "मेरोम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "बकरी", "tgt_text": "मेरोम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "भेड़", "tgt_text": "ᱵᱷᱤᱫᱤ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "भेड़", "tgt_text": "भिड़ी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "भेड़", "tgt_text": "मिंडी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "भेड़", "tgt_text": "मिंडी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "कुत्ता", "tgt_text": "ᱥᱮᱛᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "कुत्ता", "tgt_text": "सेता", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "कुत्ता", "tgt_text": "सेता", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "कुत्ता", "tgt_text": "सेता", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "बिल्ली", "tgt_text": "ᱯᱩᱥᱤ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "बिल्ली", "tgt_text": "पुसी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "बिल्ली", "tgt_text": "पुसि", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "बिल्ली", "tgt_text": "पुसि", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "हाथी", "tgt_text": "ᱦᱟᱛᱷᱤ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "हाथी", "tgt_text": "हाथी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "हाथी", "tgt_text": "हाति", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "हाथी", "tgt_text": "हाति", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "बाघ", "tgt_text": "ᱠᱩᱞ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "बाघ", "tgt_text": "कुल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "बाघ", "tgt_text": "कुल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "बाघ", "tgt_text": "कुल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "शेर", "tgt_text": "ᱥᱤᱝ ᱠᱩᱞ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "शेर", "tgt_text": "सिंग कुल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "शेर", "tgt_text": "सिंग कुल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "शेर", "tgt_text": "सिंग कुल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "भालू", "tgt_text": "ᱵᱟᱱᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "भालू", "tgt_text": "बाना", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "भालू", "tgt_text": "बाना", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "भालू", "tgt_text": "बाना", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "हिरण", "tgt_text": "ᱡᱮᱞ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "हिरण", "tgt_text": "जेल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "हिरण", "tgt_text": "जिलु", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "हिरण", "tgt_text": "जिलु", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "बंदर", "tgt_text": "ᱜᱟᱫᱤ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "बंदर", "tgt_text": "गड़ी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "बंदर", "tgt_text": "गड़ि", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "बंदर", "tgt_text": "गड़ि", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "खरगोश", "tgt_text": "ᱠᱩᱞᱟᱤ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "खरगोश", "tgt_text": "कुलाई", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "खरगोश", "tgt_text": "कुलई", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "खरगोश", "tgt_text": "कुलई", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "लोमड़ी", "tgt_text": "ᱛᱚᱭᱚ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "लोमड़ी", "tgt_text": "तोयो", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "लोमड़ी", "tgt_text": "तुयु", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "लोमड़ी", "tgt_text": "तुयु", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "घोड़ा", "tgt_text": "ᱥᱟᱫᱚᱢ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "घोड़ा", "tgt_text": "सादोम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "घोड़ा", "tgt_text": "सदोम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "घोड़ा", "tgt_text": "सदोम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "सूअर", "tgt_text": "ᱥᱩᱠᱨᱤ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "सूअर", "tgt_text": "सुकरी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "सूअर", "tgt_text": "सुकुरि", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "सूअर", "tgt_text": "सुकुरि", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "चूहा", "tgt_text": "ᱜᱩᱫᱩ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "चूहा", "tgt_text": "गुड़ू", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "चूहा", "tgt_text": "चुटु", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "चूहा", "tgt_text": "चुटु", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "गिलहरी", "tgt_text": "ᱛᱚᱨ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "गिलहरी", "tgt_text": "तोर", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "गिलहरी", "tgt_text": "तोर", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "गिलहरी", "tgt_text": "तोर", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "साँप", "tgt_text": "ᱵᱤᱧ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "साँप", "tgt_text": "बिञ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "साँप", "tgt_text": "बिञ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "साँप", "tgt_text": "बिञ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "मेंढक", "tgt_text": "ᱨᱚᱛᱮ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "मेंढक", "tgt_text": "रोटे", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "मेंढक", "tgt_text": "चोके", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "मेंढक", "tgt_text": "चोके", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "कछुआ", "tgt_text": "ᱦᱚᱨᱚ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "कछुआ", "tgt_text": "होरो", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "कछुआ", "tgt_text": "होरो", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "कछुआ", "tgt_text": "होरो", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "केकड़ा", "tgt_text": "ᱠᱟᱛᱠᱚᱢ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "केकड़ा", "tgt_text": "काटकोम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "केकड़ा", "tgt_text": "कटकोम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "केकड़ा", "tgt_text": "कटकोम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "मोर", "tgt_text": "ᱢᱟᱨᱟᱠ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "मोर", "tgt_text": "माराक्", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "मोर", "tgt_text": "माराः", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "मोर", "tgt_text": "माराः", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "कौआ", "tgt_text": "ᱠᱟᱦᱩ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "कौआ", "tgt_text": "काहू", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "कौआ", "tgt_text": "काउ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "कौआ", "tgt_text": "काउ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "गौरैया", "tgt_text": "ᱜᱷᱟᱨᱣᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "गौरैया", "tgt_text": "घारवा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "गौरैया", "tgt_text": "चुरि ओए", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "गौरैया", "tgt_text": "घरोया ओरे", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "तोता", "tgt_text": "ᱢᱤᱨᱩ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "तोता", "tgt_text": "मिरु", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "तोता", "tgt_text": "मिरु", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "तोता", "tgt_text": "मिरु", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "कबूतर", "tgt_text": "ᱯᱟᱨᱟᱣᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "कबूतर", "tgt_text": "पारावा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "कबूतर", "tgt_text": "दुदुमुल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "कबूतर", "tgt_text": "दुदुमुल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "मुर्गी", "tgt_text": "ᱥᱤᱢ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "मुर्गी", "tgt_text": "सीम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "मुर्गी", "tgt_text": "सिम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "मुर्गी", "tgt_text": "सिम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "बत्तख", "tgt_text": "ᱜᱮᱫᱮ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "बत्तख", "tgt_text": "गेड़े", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "बत्तख", "tgt_text": "गेड़े", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "बत्तख", "tgt_text": "गेड़े", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "उल्लू", "tgt_text": "ᱠᱚᱠᱚᱨ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "उल्लू", "tgt_text": "कोकोर्", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "उल्लू", "tgt_text": "कोकोर", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "उल्लू", "tgt_text": "कोकोर", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "चील", "tgt_text": "ᱠᱩᱨᱩᱤ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "चील", "tgt_text": "कुरुइ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "चील", "tgt_text": "कुरुइ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "चील", "tgt_text": "कुरुइ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "तितली", "tgt_text": "ᱯᱤᱯᱤᱨᱤᱭᱟᱝ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "तितली", "tgt_text": "पिपिरियाङ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "तितली", "tgt_text": "पमपल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "तितली", "tgt_text": "पमपल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "मधुमक्खी", "tgt_text": "ᱱᱮᱞᱮ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "मधुमक्खी", "tgt_text": "नेले", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "मधुमक्खी", "tgt_text": "हुरुमसुखु", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "मधुमक्खी", "tgt_text": "हुरुमसुखु", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "चींटी", "tgt_text": "ᱢᱩᱡ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "चींटी", "tgt_text": "मुज", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "चींटी", "tgt_text": "मुइ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "चींटी", "tgt_text": "मुइ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "मकड़ी", "tgt_text": "ᱵᱤᱱᱫᱤ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "मकड़ी", "tgt_text": "बिंदी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "मकड़ी", "tgt_text": "बिंदि", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "मकड़ी", "tgt_text": "बिंदि", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "मच्छर", "tgt_text": "ᱥᱤᱠᱤᱫᱤᱪ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "मच्छर", "tgt_text": "सिकिड़िच्", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "मच्छर", "tgt_text": "सिकिड़ी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "मच्छर", "tgt_text": "सिकिड़ी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "शरीर", "tgt_text": "ᱦᱚᱢᱚ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "शरीर", "tgt_text": "होमो", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "शरीर", "tgt_text": "होमो", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "शरीर", "tgt_text": "होमो", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "सिर", "tgt_text": "ᱵᱚᱦᱚᱠ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "सिर", "tgt_text": "बोहोक्", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "सिर", "tgt_text": "बोः", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "सिर", "tgt_text": "बोः", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "बाल", "tgt_text": "ᱩᱵ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "बाल", "tgt_text": "उप्", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "बाल", "tgt_text": "उब्", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "बाल", "tgt_text": "उब्", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "चेहरा", "tgt_text": "ᱢᱮᱛ ᱦᱟᱦᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "चेहरा", "tgt_text": "मेत् हाहा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "चेहरा", "tgt_text": "मेद् मुआड़", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "चेहरा", "tgt_text": "मेद् मुआड़", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "आँख", "tgt_text": "ᱢᱮᱛ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "आँख", "tgt_text": "मेत्", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "आँख", "tgt_text": "मेद्", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "आँख", "tgt_text": "मेद्", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "कान", "tgt_text": "ᱞᱩᱛᱩᱨ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "कान", "tgt_text": "लुतुर", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "कान", "tgt_text": "लुतुर", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "कान", "tgt_text": "लुतुर", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "नाक", "tgt_text": "ᱢᱩ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "नाक", "tgt_text": "मूँ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "नाक", "tgt_text": "मु", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "नाक", "tgt_text": "मु", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "मुँह", "tgt_text": "ᱢᱚᱪᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "मुँह", "tgt_text": "मोचा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "मुँह", "tgt_text": "मोचा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "मुँह", "tgt_text": "मोचा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "होंठ", "tgt_text": "ᱞᱩᱛᱤ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "होंठ", "tgt_text": "लुटी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "होंठ", "tgt_text": "लाचो", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "होंठ", "tgt_text": "लाचो", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "जीभ", "tgt_text": "ᱟᱞᱟᱝ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "जीभ", "tgt_text": "आलाङ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "जीभ", "tgt_text": "अलाङ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "जीभ", "tgt_text": "अलाङ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "दाँत", "tgt_text": "ᱫᱟᱛᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "दाँत", "tgt_text": "डाटा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "दाँत", "tgt_text": "डाटा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "दाँत", "tgt_text": "डाटा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "गर्दन", "tgt_text": "ᱦᱚᱛᱚᱠ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "गर्दन", "tgt_text": "होटोक्", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "गर्दन", "tgt_text": "होटोः", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "गर्दन", "tgt_text": "होटोः", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "कंधा", "tgt_text": "ᱛᱟᱨᱟᱱ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "कंधा", "tgt_text": "तारान", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "कंधा", "tgt_text": "तरन", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "कंधा", "tgt_text": "तरन", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "बाँह", "tgt_text": "ᱥᱩᱯᱩ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "बाँह", "tgt_text": "सुपु", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "बाँह", "tgt_text": "सुपु", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "बाँह", "tgt_text": "सुपु", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "हाथ", "tgt_text": "ᱛᱤ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "हाथ", "tgt_text": "ती", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "हाथ", "tgt_text": "ति", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "हाथ", "tgt_text": "ति", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "उँगली", "tgt_text": "ᱠᱟᱛᱩᱯ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "उँगली", "tgt_text": "काटुप", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "उँगली", "tgt_text": "गंडा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "उँगली", "tgt_text": "गंडा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "नाखून", "tgt_text": "ᱨᱟᱢᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "नाखून", "tgt_text": "रामा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "नाखून", "tgt_text": "रामा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "नाखून", "tgt_text": "रामा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "छाती", "tgt_text": "ᱠᱚᱫᱟᱢ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "छाती", "tgt_text": "कोड़ाम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "छाती", "tgt_text": "कुड़म", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "छाती", "tgt_text": "कुड़म", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "पेट", "tgt_text": "ᱞᱟᱪ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "पेट", "tgt_text": "लाच्", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "पेट", "tgt_text": "लाइः", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "पेट", "tgt_text": "लाइः", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "पीठ", "tgt_text": "ᱫᱮᱭᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "पीठ", "tgt_text": "देया", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "पीठ", "tgt_text": "दोया", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "पीठ", "tgt_text": "दोया", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "टाँग", "tgt_text": "ᱠᱟᱛᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "टाँग", "tgt_text": "काटा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "टाँग", "tgt_text": "काटा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "टाँग", "tgt_text": "काटा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "घुटना", "tgt_text": "ᱦᱤᱱᱛᱩ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "घुटना", "tgt_text": "हिंटू", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "घुटना", "tgt_text": "मुकुरी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "घुटना", "tgt_text": "मुकुरी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "पैर", "tgt_text": "ᱠᱟᱛᱟ ᱛᱟᱞᱠᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "पैर", "tgt_text": "काटा ताल्का", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "पैर", "tgt_text": "काटा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "पैर", "tgt_text": "काटा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "दिल", "tgt_text": "ᱚᱱᱛᱚᱨ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "दिल", "tgt_text": "ओन्तोर्", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "दिल", "tgt_text": "इम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "दिल", "tgt_text": "इम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "दिमाग", "tgt_text": "ᱦᱟᱛᱟᱝ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "दिमाग", "tgt_text": "हाताङ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "दिमाग", "tgt_text": "हतङ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "दिमाग", "tgt_text": "हतङ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "खून", "tgt_text": "ᱢᱟᱭᱟᱢ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "खून", "tgt_text": "मायाम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "खून", "tgt_text": "मायोम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "खून", "tgt_text": "मायोम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "हड्डी", "tgt_text": "ᱡᱟᱝ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "हड्डी", "tgt_text": "जाङ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "हड्डी", "tgt_text": "जंग", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "हड्डी", "tgt_text": "जंग", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "त्वचा", "tgt_text": "ᱦᱟᱨᱛᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "त्वचा", "tgt_text": "हार्ता", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "त्वचा", "tgt_text": "हरता", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "त्वचा", "tgt_text": "हरता", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "स्वास्थ्य", "tgt_text": "ᱦᱚᱨᱢᱚ ᱱᱟᱯᱟᱭ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "स्वास्थ्य", "tgt_text": "होड़मो नापाय", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "स्वास्थ्य", "tgt_text": "बुगिन होमो", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "स्वास्थ्य", "tgt_text": "बुगिन होमो", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "साफ़", "tgt_text": "ᱥᱟᱯᱷᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "साफ़", "tgt_text": "साफा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "साफ़", "tgt_text": "फरचा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "साफ़", "tgt_text": "फरचा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "साबुन", "tgt_text": "ᱥᱟᱵᱩᱱ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "साबुन", "tgt_text": "साबुन", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "साबुन", "tgt_text": "साबुन", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "साबुन", "tgt_text": "साबुन", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "स्नान", "tgt_text": "ᱩᱢᱩᱠ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "स्नान", "tgt_text": "उमुक्", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "स्नान", "tgt_text": "उमेन", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "स्नान", "tgt_text": "उमेन", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "दवाई", "tgt_text": "ᱨᱟᱱ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "दवाई", "tgt_text": "रान", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "दवाई", "tgt_text": "रानु", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "दवाई", "tgt_text": "रानु", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "डॉक्टर", "tgt_text": "ᱨᱟᱱᱟᱭᱤᱪ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "डॉक्टर", "tgt_text": "रानायिच्", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "डॉक्टर", "tgt_text": "डॉक्टर", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "डॉक्टर", "tgt_text": "डॉक्टर", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "बुखार", "tgt_text": "ᱨᱩᱣᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "बुखार", "tgt_text": "रुवा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "बुखार", "tgt_text": "रुवा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "बुखार", "tgt_text": "रुवा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "आराम", "tgt_text": "ᱡᱤᱨᱟᱩ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "आराम", "tgt_text": "जिरौ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "आराम", "tgt_text": "जिरुब", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "आराम", "tgt_text": "जिरुब", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "परिवार", "tgt_text": "ᱜᱷᱟᱨᱚᱱᱡ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "परिवार", "tgt_text": "घारोंज", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "परिवार", "tgt_text": "ओवाः होको", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "परिवार", "tgt_text": "ओड़ाः होड़ोको", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "माँ", "tgt_text": "ᱟᱭᱚ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "माँ", "tgt_text": "आयो", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "माँ", "tgt_text": "एंगा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "माँ", "tgt_text": "एंगा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "पिता", "tgt_text": "ᱵᱟᱵᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "पिता", "tgt_text": "बाबा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "पिता", "tgt_text": "अपु", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "पिता", "tgt_text": "अपु", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "भाई", "tgt_text": "ᱫᱟᱫᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "भाई", "tgt_text": "दादा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "भाई", "tgt_text": "दादा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "भाई", "tgt_text": "दादा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "बहन", "tgt_text": "ᱫᱟᱤ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "बहन", "tgt_text": "दाई", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "बहन", "tgt_text": "अजि", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "बहन", "tgt_text": "अजि", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "दादाजी", "tgt_text": "ᱜᱚᱨᱚᱢ ᱵᱟᱵᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "दादाजी", "tgt_text": "गोरोम बाबा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "दादाजी", "tgt_text": "तताङ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "दादाजी", "tgt_text": "तताङ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "दादीजी", "tgt_text": "ᱜᱚᱨᱚᱢ ᱟᱭᱚ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "दादीजी", "tgt_text": "गोरोम आयो", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "दादीजी", "tgt_text": "जिया", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "दादीजी", "tgt_text": "जिया", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "चाचा", "tgt_text": "ᱠᱟᱠᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "चाचा", "tgt_text": "काका", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "चाचा", "tgt_text": "काका", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "चाचा", "tgt_text": "काका", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "चाची", "tgt_text": "ᱠᱟᱠᱤ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "चाची", "tgt_text": "काकी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "चाची", "tgt_text": "काकी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "चाची", "tgt_text": "काकी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "बच्चा", "tgt_text": "ᱜᱤᱫᱨᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "बच्चा", "tgt_text": "गिदरा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "बच्चा", "tgt_text": "होन", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "बच्चा", "tgt_text": "होन", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "लड़का", "tgt_text": "ᱠᱚᱫᱟ ᱜᱤᱫᱨᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "लड़का", "tgt_text": "कोड़ा गिदरा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "लड़का", "tgt_text": "कोवा होन", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "लड़का", "tgt_text": "कोड़ा होन", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "लड़की", "tgt_text": "ᱠᱩᱫᱤ ᱜᱤᱫᱨᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "लड़की", "tgt_text": "कुड़ी गिदरा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "लड़की", "tgt_text": "कुइ होन", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "लड़की", "tgt_text": "कुड़ी होन", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "इंसान", "tgt_text": "ᱦᱚᱨ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "इंसान", "tgt_text": "होड़", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "इंसान", "tgt_text": "हो", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "इंसान", "tgt_text": "होड़ो", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "दोस्त", "tgt_text": "ᱜᱟᱛᱮ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "दोस्त", "tgt_text": "गाते", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "दोस्त", "tgt_text": "गाति", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "दोस्त", "tgt_text": "गाति", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "किसान", "tgt_text": "ᱪᱟᱥᱤ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "किसान", "tgt_text": "चासी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "किसान", "tgt_text": "चासि", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "किसान", "tgt_text": "चासि", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "शिक्षक", "tgt_text": "ᱢᱟᱪᱮᱛ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "शिक्षक", "tgt_text": "माचेत्", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "शिक्षक", "tgt_text": "इतुनिः", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "शिक्षक", "tgt_text": "इतुनिः", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "विद्यार्थी", "tgt_text": "ᱯᱟᱫᱷᱟᱣ ᱜᱤᱫᱨᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "विद्यार्थी", "tgt_text": "पाड़हाव गिदरा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "विद्यार्थी", "tgt_text": "इतुन होन", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "विद्यार्थी", "tgt_text": "इतुन होन", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "गाँव", "tgt_text": "ᱟᱛᱩ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "गाँव", "tgt_text": "आतो", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "गाँव", "tgt_text": "हातु", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "गाँव", "tgt_text": "हातु", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "शहर", "tgt_text": "ᱵᱟᱡᱟᱨ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "शहर", "tgt_text": "बाजार", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "शहर", "tgt_text": "शहर", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "शहर", "tgt_text": "शहर", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "हाट बाज़ार", "tgt_text": "ᱦᱟᱛᱤᱭᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "हाट बाज़ार", "tgt_text": "हाटिया", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "हाट बाज़ार", "tgt_text": "हाट", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "हाट बाज़ार", "tgt_text": "हाट", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "घर", "tgt_text": "ᱚᱨᱟᱠ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "घर", "tgt_text": "ओड़ाक्", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "घर", "tgt_text": "ओवाः", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "घर", "tgt_text": "ओड़ाः", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "कमरा", "tgt_text": "ᱠᱩᱛᱷᱨᱤ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "कमरा", "tgt_text": "कुठरी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "कमरा", "tgt_text": "भितर ओवाः", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "कमरा", "tgt_text": "कुठरी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "दरवाज़ा", "tgt_text": "ᱫᱩᱣᱟᱨ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "दरवाज़ा", "tgt_text": "दुवार", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "दरवाज़ा", "tgt_text": "दुवर", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "दरवाज़ा", "tgt_text": "दुवर", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "खिड़की", "tgt_text": "ᱡᱷᱟᱨᱚᱠᱷᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "खिड़की", "tgt_text": "झरोखा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "खिड़की", "tgt_text": "खिड़की", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "खिड़की", "tgt_text": "खिड़की", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "छत", "tgt_text": "ᱥᱟᱨᱤᱢ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "छत", "tgt_text": "सारिम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "छत", "tgt_text": "सरिम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "छत", "tgt_text": "सरिम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "दीवार", "tgt_text": "ᱵᱷᱤᱛ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "दीवार", "tgt_text": "भीत", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "दीवार", "tgt_text": "पाचरी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "दीवार", "tgt_text": "पाचरी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "आँगन", "tgt_text": "ᱨᱟᱪᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "आँगन", "tgt_text": "राचा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "आँगन", "tgt_text": "राचा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "आँगन", "tgt_text": "राचा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "चारपाई", "tgt_text": "ᱯᱟᱨᱠᱚᱢ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "चारपाई", "tgt_text": "पारकोम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "चारपाई", "tgt_text": "परकोम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "चारपाई", "tgt_text": "परकोम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "चटाई", "tgt_text": "ᱯᱟᱛᱤᱭᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "चटाई", "tgt_text": "पाटिया", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "चटाई", "tgt_text": "पटिया", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "चटाई", "tgt_text": "पटिया", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "घड़ा", "tgt_text": "ᱛᱩᱠᱩᱪ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "घड़ा", "tgt_text": "टुकुच्", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "घड़ा", "tgt_text": "चटु", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "घड़ा", "tgt_text": "चटु", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "टोकरी", "tgt_text": "ᱠᱷᱟᱱᱪᱤ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "टोकरी", "tgt_text": "खांचि", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "टोकरी", "tgt_text": "टुकी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "टोकरी", "tgt_text": "टुकी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "रास्ता", "tgt_text": "ᱦᱚᱨ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "रास्ता", "tgt_text": "होर", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "रास्ता", "tgt_text": "होरा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "रास्ता", "tgt_text": "होरा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "पुल", "tgt_text": "ᱥᱟᱱᱠᱚ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "पुल", "tgt_text": "सांको", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "पुल", "tgt_text": "पुल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "पुल", "tgt_text": "पुल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "साइकिल", "tgt_text": "ᱥᱟᱤᱠᱤᱞ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "साइकिल", "tgt_text": "साइकिल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "साइकिल", "tgt_text": "साइकिल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "साइकिल", "tgt_text": "साइकिल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "कपड़े", "tgt_text": "ᱠᱤᱪᱨᱤᱪ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "कपड़े", "tgt_text": "किचरिच्", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "कपड़े", "tgt_text": "लिजाः", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "कपड़े", "tgt_text": "लिजाः", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "मांदर", "tgt_text": "ᱛᱩᱢᱫᱟᱠ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "मांदर", "tgt_text": "तुमदाक्", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "मांदर", "tgt_text": "दुमङ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "मांदर", "tgt_text": "दुमङ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "बाँसुरी", "tgt_text": "ᱛᱤᱨᱤᱭᱚ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "बाँसुरी", "tgt_text": "तिरियो", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "बाँसुरी", "tgt_text": "रुतु", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "बाँसुरी", "tgt_text": "रुतु", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "त्योहार", "tgt_text": "ᱯᱚᱨᱚᱵ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "त्योहार", "tgt_text": "पोरब", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "त्योहार", "tgt_text": "पोरब", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "त्योहार", "tgt_text": "पोरब", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "भोजन", "tgt_text": "ᱡᱚᱢᱟᱠ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "भोजन", "tgt_text": "जोमाक्", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "भोजन", "tgt_text": "जोमेयाः", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "भोजन", "tgt_text": "जोमेयाः", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "भात", "tgt_text": "ᱫᱟᱠᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "भात", "tgt_text": "दाका", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "भात", "tgt_text": "मंडी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "भात", "tgt_text": "मंडी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "धान", "tgt_text": "ᱦᱚᱫᱚ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "धान", "tgt_text": "होड़ो", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "धान", "tgt_text": "बाबा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "धान", "tgt_text": "बाबा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "चावल", "tgt_text": "ᱪᱟᱣᱞᱮ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "चावल", "tgt_text": "चावले", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "चावल", "tgt_text": "चउली", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "चावल", "tgt_text": "चउली", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "गेहूँ", "tgt_text": "ᱜᱚᱦᱚᱢ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "गेहूँ", "tgt_text": "गोहोम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "गेहूँ", "tgt_text": "गोहोम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "गेहूँ", "tgt_text": "गोहोम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "मक्का", "tgt_text": "ᱡᱚᱱᱫᱨᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "मक्का", "tgt_text": "जोंडरा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "मक्का", "tgt_text": "जोंडरा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "मक्का", "tgt_text": "जोंडरा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "रोटी", "tgt_text": "ᱯᱤᱛᱷᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "रोटी", "tgt_text": "पीठा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "रोटी", "tgt_text": "लाड", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "रोटी", "tgt_text": "लाड", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "दाल", "tgt_text": "ᱫᱟᱞ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "दाल", "tgt_text": "दाल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "दाल", "tgt_text": "दाली", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "दाल", "tgt_text": "दाली", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "साग सब्ज़ी", "tgt_text": "ᱟᱨᱟᱠ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "साग सब्ज़ी", "tgt_text": "आड़ाक्", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "साग सब्ज़ी", "tgt_text": "आड़ाः", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "साग सब्ज़ी", "tgt_text": "आड़ाः", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "दूध", "tgt_text": "ᱛᱚᱣᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "दूध", "tgt_text": "तोवा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "दूध", "tgt_text": "तोवा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "दूध", "tgt_text": "तोवा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "दही", "tgt_text": "ᱫᱟᱦᱮ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "दही", "tgt_text": "दाहे", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "दही", "tgt_text": "दही", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "दही", "tgt_text": "दही", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "नमक", "tgt_text": "ᱵᱩᱞᱩᱝ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "नमक", "tgt_text": "बुलुङ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "नमक", "tgt_text": "बुलुङ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "नमक", "tgt_text": "बुलुङ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "चीनी", "tgt_text": "ᱪᱤᱱᱤ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "चीनी", "tgt_text": "चीनी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "चीनी", "tgt_text": "चीनी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "चीनी", "tgt_text": "चीनी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "शहद", "tgt_text": "ᱱᱮᱞᱮ ᱨᱟᱥᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "शहद", "tgt_text": "नेले रासा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "शहद", "tgt_text": "हुरुमसुखु रासा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "शहद", "tgt_text": "हुरुमसुखु रासा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "तेल", "tgt_text": "ᱥᱩᱱᱩᱢ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "तेल", "tgt_text": "सुनुम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "तेल", "tgt_text": "सुनुम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "तेल", "tgt_text": "सुनुम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "अंडा", "tgt_text": "ᱵᱤᱞᱤ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "अंडा", "tgt_text": "बिली", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "अंडा", "tgt_text": "जरोम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "अंडा", "tgt_text": "जरोम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "आम", "tgt_text": "ᱩᱞ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "आम", "tgt_text": "उल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "आम", "tgt_text": "उलि", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "आम", "tgt_text": "उलि", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "केला", "tgt_text": "ᱠᱟᱭᱨᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "केला", "tgt_text": "कायरा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "केला", "tgt_text": "कादाल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "केला", "tgt_text": "कादाल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "कटहल", "tgt_text": "ᱠᱟᱱᱛᱟᱫ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "कटहल", "tgt_text": "कांटाड़", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "कटहल", "tgt_text": "कंटारा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "कटहल", "tgt_text": "कंटारा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "इमली", "tgt_text": "ᱡᱚᱡᱚ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "इमली", "tgt_text": "जोजो", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "इमली", "tgt_text": "जोजो", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "इमली", "tgt_text": "जोजो", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "अमरूद", "tgt_text": "ᱛᱟᱢᱨᱟᱥ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "अमरूद", "tgt_text": "तामरास", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "अमरूद", "tgt_text": "तामरास", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "अमरूद", "tgt_text": "तामरास", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "आलू", "tgt_text": "ᱟᱞᱩ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "आलू", "tgt_text": "आलू", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "आलू", "tgt_text": "आलू", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "आलू", "tgt_text": "आलू", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "प्याज", "tgt_text": "ᱯᱤᱭᱟᱡ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "प्याज", "tgt_text": "पियाज", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "प्याज", "tgt_text": "पियाज", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "प्याज", "tgt_text": "पियाज", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "टमाटर", "tgt_text": "ᱵᱤᱞᱟᱛᱤ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "टमाटर", "tgt_text": "बिलाती", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "टमाटर", "tgt_text": "बिलाती", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "टमाटर", "tgt_text": "बिलाती", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "मिर्च", "tgt_text": "ᱢᱟᱨᱤᱪ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "मिर्च", "tgt_text": "मारिच्", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "मिर्च", "tgt_text": "मर्चि", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "मिर्च", "tgt_text": "मर्चि", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "हल्दी", "tgt_text": "ᱥᱟᱥᱟᱝ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "हल्दी", "tgt_text": "सासाङ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "हल्दी", "tgt_text": "ससङ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "हल्दी", "tgt_text": "ससङ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "मीठा", "tgt_text": "ᱦᱮᱫᱮᱢ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "मीठा", "tgt_text": "हेड़ेम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "मीठा", "tgt_text": "सिबिल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "मीठा", "tgt_text": "सिबिल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "खट्टा", "tgt_text": "ᱡᱚᱡᱚ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "खट्टा", "tgt_text": "जोजो", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "खट्टा", "tgt_text": "जोजो", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "खट्टा", "tgt_text": "जोजो", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "कड़वा", "tgt_text": "ᱦᱟᱫᱷᱟᱫ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "कड़वा", "tgt_text": "हाड़हात्", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "कड़वा", "tgt_text": "हरद", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "कड़वा", "tgt_text": "हरद", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "खेत", "tgt_text": "ᱵᱟᱫ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "खेत", "tgt_text": "बाद्", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "खेत", "tgt_text": "लोयोङ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "खेत", "tgt_text": "लोयोङ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "हल", "tgt_text": "ᱱᱟᱦᱮᱞ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "हल", "tgt_text": "नाहेल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "हल", "tgt_text": "नाएल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "हल", "tgt_text": "नाएल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "हँसिया", "tgt_text": "ᱫᱟᱛᱨᱚᱢ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "हँसिया", "tgt_text": "दातरोम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "हँसिया", "tgt_text": "दातरोम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "हँसिया", "tgt_text": "दातरोम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "फ़सल", "tgt_text": "ᱤᱨ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "फ़सल", "tgt_text": "इर", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "फ़सल", "tgt_text": "इर", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "फ़सल", "tgt_text": "इर", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "भूख", "tgt_text": "ᱨᱮᱝᱮᱪ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "भूख", "tgt_text": "रेंगेच्", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "भूख", "tgt_text": "रेंगेः", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "भूख", "tgt_text": "रेंगेः", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "शून्य", "tgt_text": "ᱥᱩᱱ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "शून्य", "tgt_text": "सुन", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "शून्य", "tgt_text": "सुन", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "शून्य", "tgt_text": "सुन", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "एक", "tgt_text": "ᱢᱤᱛ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "एक", "tgt_text": "मियद्", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "एक", "tgt_text": "मियद्", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "दो", "tgt_text": "बरिया", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "दो", "tgt_text": "बरिया", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "चार", "tgt_text": "ᱯᱚᱱ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "चार", "tgt_text": "पोन", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "चार", "tgt_text": "उपुनिया", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "चार", "tgt_text": "उपुनिया", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "पाँच", "tgt_text": "ᱢᱚᱨᱮ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "पाँच", "tgt_text": "मोंड़े", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "पाँच", "tgt_text": "मोया", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "पाँच", "tgt_text": "मोड़ेया", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "छह", "tgt_text": "ᱛᱩᱨᱩᱭ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "छह", "tgt_text": "तुरुय", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "छह", "tgt_text": "तुरिया", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "छह", "tgt_text": "तुरिया", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "सात", "tgt_text": "ᱮᱭᱟᱭ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "सात", "tgt_text": "एयाय", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "सात", "tgt_text": "आया", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "सात", "tgt_text": "एया", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "आठ", "tgt_text": "ᱤᱨᱟᱞ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "आठ", "tgt_text": "इरल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "आठ", "tgt_text": "इरल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "आठ", "tgt_text": "इरालिया", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "नौ", "tgt_text": "ᱟᱨᱮ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "नौ", "tgt_text": "आरे", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "नौ", "tgt_text": "आरे", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "नौ", "tgt_text": "आरेया", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "दस", "tgt_text": "ᱜᱮᱞ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "दस", "tgt_text": "गेल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "दस", "tgt_text": "गेल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "दस", "tgt_text": "गेल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "ग्यारह", "tgt_text": "ᱜᱮᱞ ᱢᱤᱛ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "ग्यारह", "tgt_text": "गेल मित्", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "ग्यारह", "tgt_text": "गेल मियद्", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "ग्यारह", "tgt_text": "गेल मियद्", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "बारह", "tgt_text": "ᱜᱮᱞ ᱵᱟᱨ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "बारह", "tgt_text": "गेल बार", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "बारह", "tgt_text": "गेल बरिया", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "बारह", "tgt_text": "गेल बरिया", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "तेरह", "tgt_text": "ᱜᱮᱞ ᱯᱮ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "तेरह", "tgt_text": "गेल पे", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "तेरह", "tgt_text": "गेल अपिया", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "तेरह", "tgt_text": "गेल अपिया", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "चौदह", "tgt_text": "ᱜᱮᱞ ᱯᱚᱱ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "चौदह", "tgt_text": "गेल पोन", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "चौदह", "tgt_text": "गेल उपुनिया", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "चौदह", "tgt_text": "गेल उपुनिया", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "पंद्रह", "tgt_text": "ᱜᱮᱞ ᱢᱚᱨᱮ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "पंद्रह", "tgt_text": "गेल मोंड़े", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "पंद्रह", "tgt_text": "गेल मोया", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "पंद्रह", "tgt_text": "गेल मोड़ेया", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "सोलह", "tgt_text": "ᱜᱮᱞ ᱛᱩᱨᱩᱭ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "सोलह", "tgt_text": "गेल तुरुय", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "सोलह", "tgt_text": "गेल तुरिया", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "सोलह", "tgt_text": "गेल तुरिया", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "सत्रह", "tgt_text": "ᱜᱮᱞ ᱮᱭᱟᱭ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "सत्रह", "tgt_text": "गेल एयाय", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "सत्रह", "tgt_text": "गेल आया", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "सत्रह", "tgt_text": "गेल एया", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "अठारह", "tgt_text": "ᱜᱮᱞ ᱤᱨᱟᱞ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "अठारह", "tgt_text": "गेल इरल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "अठारह", "tgt_text": "गेल इरल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "अठारह", "tgt_text": "गेल इरालिया", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "उन्नीस", "tgt_text": "ᱜᱮᱞ ᱟᱨᱮ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "उन्नीस", "tgt_text": "गेल आरे", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "उन्नीस", "tgt_text": "गेल आरे", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "उन्नीस", "tgt_text": "गेल आरेया", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "बीस", "tgt_text": "ᱢᱤᱛ ᱤᱥᱤ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "बीस", "tgt_text": "मित् इसी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "बीस", "tgt_text": "मियद् हिसी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "बीस", "tgt_text": "मियद् हिसी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "सौ", "tgt_text": "ᱢᱤᱛ ᱥᱟᱭ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "सौ", "tgt_text": "मित् साय", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "सौ", "tgt_text": "मोया हिसी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "सौ", "tgt_text": "मोड़ेया हिसी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "संख्या", "tgt_text": "ᱞᱮᱠᱷᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "संख्या", "tgt_text": "लेखा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "संख्या", "tgt_text": "लेखा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "संख्या", "tgt_text": "लेखा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "जोड़", "tgt_text": "ᱥᱮᱞᱮᱫ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "जोड़", "tgt_text": "सेलेत्", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "जोड़", "tgt_text": "जमा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "जोड़", "tgt_text": "जमा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "घटाव", "tgt_text": "ᱵᱷᱮᱜᱮᱫ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "घटाव", "tgt_text": "भेगेत्", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "घटाव", "tgt_text": "घटाव", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "घटाव", "tgt_text": "घटाव", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "गुणा", "tgt_text": "ᱜᱟᱵᱟᱱ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "गुणा", "tgt_text": "गाबान", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "गुणा", "tgt_text": "गुणा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "गुणा", "tgt_text": "गुणा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "भाग", "tgt_text": "ᱦᱟᱛᱤᱝ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "भाग", "tgt_text": "हाटिङ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "भाग", "tgt_text": "हटिङ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "भाग", "tgt_text": "हटिङ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "बराबर", "tgt_text": "ᱥᱚᱢᱟᱱ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "बराबर", "tgt_text": "सोमान", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "बराबर", "tgt_text": "बराबर", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "बराबर", "tgt_text": "बराबर", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "आधा", "tgt_text": "ᱛᱟᱞᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "आधा", "tgt_text": "ताला", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "आधा", "tgt_text": "ताला", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "आधा", "tgt_text": "ताला", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "गोला", "tgt_text": "ᱜᱩᱞᱟᱱᱫ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "गोला", "tgt_text": "गुलांड", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "गोला", "tgt_text": "गोल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "गोला", "tgt_text": "गोल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "वर्ग", "tgt_text": "ᱯᱚᱱ ᱠᱚᱱᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "वर्ग", "tgt_text": "पोन कोणा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "वर्ग", "tgt_text": "उपुन कोणा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "वर्ग", "tgt_text": "उपुन कोणा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "त्रिभुज", "tgt_text": "ᱯᱮ ᱠᱚᱱᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "त्रिभुज", "tgt_text": "पे कोणा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "त्रिभुज", "tgt_text": "अपि कोणा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "त्रिभुज", "tgt_text": "अपि कोणा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "बड़ा", "tgt_text": "ᱢᱟᱨᱟᱝ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "बड़ा", "tgt_text": "माराङ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "बड़ा", "tgt_text": "मरङ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "बड़ा", "tgt_text": "मरङ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "छोटा", "tgt_text": "ᱦᱩᱫᱤᱧ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "छोटा", "tgt_text": "हुडिञ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "छोटा", "tgt_text": "हुड़िङ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "छोटा", "tgt_text": "हुड़िङ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "बहुत", "tgt_text": "ᱟᱭᱢᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "बहुत", "tgt_text": "आयमा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "बहुत", "tgt_text": "एसु", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "बहुत", "tgt_text": "एसु", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "रंग", "tgt_text": "ᱨᱚᱝ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "रंग", "tgt_text": "रोङ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "रंग", "tgt_text": "रोङ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "रंग", "tgt_text": "रोङ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "सफ़ेद", "tgt_text": "ᱯᱩᱱᱫ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "सफ़ेद", "tgt_text": "पुंड", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "सफ़ेद", "tgt_text": "पुंडि", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "सफ़ेद", "tgt_text": "पुंडि", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "काला", "tgt_text": "ᱦᱮᱱᱫᱮ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "काला", "tgt_text": "हेंदे", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "काला", "tgt_text": "हेंदे", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "काला", "tgt_text": "हेंदे", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "लाल", "tgt_text": "ᱟᱨᱟᱠ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "लाल", "tgt_text": "आराक्", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "लाल", "tgt_text": "आराः", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "लाल", "tgt_text": "आराः", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "पीला", "tgt_text": "ᱥᱟᱥᱟᱝ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "पीला", "tgt_text": "सासाङ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "पीला", "tgt_text": "ससङ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "पीला", "tgt_text": "ससङ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "हरा", "tgt_text": "ᱦᱟᱨᱤᱭᱟᱫ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "हरा", "tgt_text": "हारियाड़", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "हरा", "tgt_text": "हरियाड़", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "हरा", "tgt_text": "हरियाड़", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "नीला", "tgt_text": "ᱞᱤᱞ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "नीला", "tgt_text": "लिल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "नीला", "tgt_text": "लिल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "नीला", "tgt_text": "लिल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "भूरा", "tgt_text": "ᱦᱟᱥᱟ ᱨᱚᱝ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "भूरा", "tgt_text": "हासा रोङ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "भूरा", "tgt_text": "हसा रोङ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "भूरा", "tgt_text": "हसा रोङ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "दिन", "tgt_text": "ᱢᱟᱦᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "दिन", "tgt_text": "माहा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "दिन", "tgt_text": "सिंगी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "दिन", "tgt_text": "सिंगी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "रात", "tgt_text": "ᱧᱤᱱᱫᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "रात", "tgt_text": "ञिंदा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "रात", "tgt_text": "निदा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "रात", "tgt_text": "निदा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "सुबह", "tgt_text": "ᱥᱮᱛᱟᱠ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "सुबह", "tgt_text": "सेताक्", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "सुबह", "tgt_text": "सेताः", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "सुबह", "tgt_text": "सेताः", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "दोपहर", "tgt_text": "ᱛᱤᱠᱤᱱ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "दोपहर", "tgt_text": "तिकिन", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "दोपहर", "tgt_text": "तिकिन", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "दोपहर", "tgt_text": "तिकिन", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "शाम", "tgt_text": "ᱟᱭᱩᱵ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "शाम", "tgt_text": "आयुब", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "शाम", "tgt_text": "आयुब", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "शाम", "tgt_text": "आयुब", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "आज", "tgt_text": "ᱛᱮᱦᱮᱧ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "आज", "tgt_text": "तेहेञ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "आज", "tgt_text": "तिसिङ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "आज", "tgt_text": "तिसिङ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "कल", "tgt_text": "ᱜᱟᱯᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "कल", "tgt_text": "गापा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "कल", "tgt_text": "गपा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "कल", "tgt_text": "गपा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "बीता कल", "tgt_text": "ᱦᱚᱞᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "बीता कल", "tgt_text": "होला", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "बीता कल", "tgt_text": "होला", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "बीता कल", "tgt_text": "होला", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "सप्ताह", "tgt_text": "ᱦᱟᱯᱛᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "सप्ताह", "tgt_text": "हाप्ता", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "सप्ताह", "tgt_text": "हप्ता", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "सप्ताह", "tgt_text": "हप्ता", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "महीना", "tgt_text": "ᱪᱟᱱᱫᱚ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "महीना", "tgt_text": "चांदो", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "महीना", "tgt_text": "चंदु", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "महीना", "tgt_text": "चंदु", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "साल", "tgt_text": "ᱥᱮᱨᱢᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "साल", "tgt_text": "सेरमा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "साल", "tgt_text": "सिरमा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "साल", "tgt_text": "सिरमा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "गर्मी", "tgt_text": "ᱥᱤᱛᱩᱝ ᱫᱤᱱ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "गर्मी", "tgt_text": "सितुङ दिन", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "गर्मी", "tgt_text": "जेते दिन", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "गर्मी", "tgt_text": "जेते दिन", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "सर्दी", "tgt_text": "ᱨᱟᱵᱟᱝ ᱫᱤᱱ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "सर्दी", "tgt_text": "राबाङ दिन", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "सर्दी", "tgt_text": "रबङ दिन", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "सर्दी", "tgt_text": "रबङ दिन", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "बरसात", "tgt_text": "ᱡᱟᱯᱩᱫ ᱫᱤᱱ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "बरसात", "tgt_text": "जापुद् दिन", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "बरसात", "tgt_text": "जर्गी दाअ्", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "बरसात", "tgt_text": "जर्गी दिन", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "पूर्व", "tgt_text": "ᱥᱤᱝᱤ ᱨᱟᱠᱟᱯ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "पूर्व", "tgt_text": "सिंगी राकाप", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "पूर्व", "tgt_text": "सिंगी तुड़ोः", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "पूर्व", "tgt_text": "सिंगी तुड़ोः", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "पश्चिम", "tgt_text": "ᱥᱤᱝᱤ ᱦᱟᱥᱩᱨ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "पश्चिम", "tgt_text": "सिंगी हासुर", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "पश्चिम", "tgt_text": "सिंगी हसुर", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "पश्चिम", "tgt_text": "सिंगी हसुर", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "उत्तर", "tgt_text": "ᱠᱚᱭᱮ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "उत्तर", "tgt_text": "कोये", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "उत्तर", "tgt_text": "उत्तर", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "उत्तर", "tgt_text": "उत्तर", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "दक्षिण", "tgt_text": "ᱠᱚᱧᱮ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "दक्षिण", "tgt_text": "कोञे", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "दक्षिण", "tgt_text": "दक्षिण", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "दक्षिण", "tgt_text": "दक्षिण", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "विद्यालय", "tgt_text": "ᱟᱥᱨᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "विद्यालय", "tgt_text": "आसड़ा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "विद्यालय", "tgt_text": "इतुन ओवाः", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "विद्यालय", "tgt_text": "इतुन ओड़ाः", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "कक्षा", "tgt_text": "ᱪᱟᱱᱟᱪ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "कक्षा", "tgt_text": "चानाच्", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "कक्षा", "tgt_text": "इतुन कुठरी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "कक्षा", "tgt_text": "इतुन कुठरी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "किताब", "tgt_text": "ᱯᱩᱛᱷᱤ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "किताब", "tgt_text": "पुथी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "किताब", "tgt_text": "पुथि", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "किताब", "tgt_text": "पुथि", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "कॉपी", "tgt_text": "ᱠᱷᱟᱛᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "कॉपी", "tgt_text": "खाता", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "कॉपी", "tgt_text": "खाता", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "कॉपी", "tgt_text": "खाता", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "कलम", "tgt_text": "ᱠᱚᱞᱚᱢ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "कलम", "tgt_text": "कोलोम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "कलम", "tgt_text": "कोलोम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "कलम", "tgt_text": "कोलोम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "पेंसिल", "tgt_text": "ᱯᱮᱱᱥᱤᱞ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "पेंसिल", "tgt_text": "पेंसिल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "पेंसिल", "tgt_text": "पेंसिल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "पेंसिल", "tgt_text": "पेंसिल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "कागज़", "tgt_text": "ᱠᱟᱜᱚᱡ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "कागज़", "tgt_text": "कागोज", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "कागज़", "tgt_text": "कगोज", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "कागज़", "tgt_text": "कगोज", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "बस्ता", "tgt_text": "ᱡᱷᱚᱞᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "बस्ता", "tgt_text": "झोला", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "बस्ता", "tgt_text": "झोला", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "बस्ता", "tgt_text": "झोला", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "श्यामपट्ट", "tgt_text": "ᱦᱮᱱᱫᱮ ᱯᱟᱛᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "श्यामपट्ट", "tgt_text": "हेंदे पाटा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "श्यामपट्ट", "tgt_text": "हेंदे पटा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "श्यामपट्ट", "tgt_text": "हेंदे पटा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "खड़िया", "tgt_text": "ᱠᱷᱟᱫᱤ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "खड़िया", "tgt_text": "खड़ी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "खड़िया", "tgt_text": "खड़ी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "खड़िया", "tgt_text": "खड़ी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "कुर्सी", "tgt_text": "ᱢᱟᱪᱤ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "कुर्सी", "tgt_text": "माची", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "कुर्सी", "tgt_text": "मची", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "कुर्सी", "tgt_text": "मची", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "मेज़", "tgt_text": "ᱢᱮᱡ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "मेज़", "tgt_text": "मेज", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "मेज़", "tgt_text": "मेज", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "मेज़", "tgt_text": "मेज", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "घंटी", "tgt_text": "ᱜᱷᱟᱱᱛᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "घंटी", "tgt_text": "घंटा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "घंटी", "tgt_text": "घंटी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "घंटी", "tgt_text": "घंटी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "पाठ", "tgt_text": "ᱯᱟᱛᱷ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "पाठ", "tgt_text": "पाठ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "पाठ", "tgt_text": "पड़हाव", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "पाठ", "tgt_text": "पड़हाव", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "प्रश्न", "tgt_text": "ᱠᱩᱠᱞᱤ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "प्रश्न", "tgt_text": "कुकली", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "प्रश्न", "tgt_text": "कुलि", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "प्रश्न", "tgt_text": "कुलि", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "उत्तर", "tgt_text": "ᱛᱮᱞᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "उत्तर", "tgt_text": "तेला", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "उत्तर", "tgt_text": "जवाब", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "उत्तर", "tgt_text": "जवाब", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "शब्द", "tgt_text": "ᱥᱟᱵᱟᱫ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "शब्द", "tgt_text": "साबात्", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "शब्द", "tgt_text": "काजि", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "शब्द", "tgt_text": "काजि", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "अक्षर", "tgt_text": "ᱪᱤᱠᱤ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "अक्षर", "tgt_text": "चिकी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "अक्षर", "tgt_text": "चिन्ह", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "अक्षर", "tgt_text": "ओल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "भाषा", "tgt_text": "ᱯᱟᱨᱥᱤ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "भाषा", "tgt_text": "पारसी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "भाषा", "tgt_text": "जगर", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "भाषा", "tgt_text": "जगर", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "कहानी", "tgt_text": "ᱠᱟᱦᱱᱤ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "कहानी", "tgt_text": "काहनी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "कहानी", "tgt_text": "कहनी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "कहानी", "tgt_text": "कहनी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "गीत", "tgt_text": "ᱥᱮᱨᱮᱧ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "गीत", "tgt_text": "सेरेञ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "गीत", "tgt_text": "दुरङ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "गीत", "tgt_text": "दुरङ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "चित्र", "tgt_text": "ᱪᱤᱛᱟᱫ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "चित्र", "tgt_text": "चिताड़", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "चित्र", "tgt_text": "चित्र", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "चित्र", "tgt_text": "चित्र", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "नाम", "tgt_text": "ᱧᱩᱛᱩᱢ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "नाम", "tgt_text": "ञुतुम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "नाम", "tgt_text": "नुतुम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "नाम", "tgt_text": "नुतुम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "ज्ञान", "tgt_text": "ᱜᱤᱭᱟᱱ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "ज्ञान", "tgt_text": "गियान", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "ज्ञान", "tgt_text": "सेड़ा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "ज्ञान", "tgt_text": "सेड़ा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "विज्ञान", "tgt_text": "ᱵᱤᱜᱭᱟᱱ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "विज्ञान", "tgt_text": "विज्ञान", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "विज्ञान", "tgt_text": "विज्ञान", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "विज्ञान", "tgt_text": "विज्ञान", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "गणित", "tgt_text": "ᱮᱞᱠᱷᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "गणित", "tgt_text": "एल्खा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "गणित", "tgt_text": "लेखा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "गणित", "tgt_text": "लेखा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "परीक्षा", "tgt_text": "ᱵᱤᱫᱟᱣ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "परीक्षा", "tgt_text": "बिडाव", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "परीक्षा", "tgt_text": "परीक्षा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "परीक्षा", "tgt_text": "परीक्षा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "कार्यपत्रक", "tgt_text": "ᱠᱟᱢᱤ ᱠᱟᱜᱚᱡ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "कार्यपत्रक", "tgt_text": "कामी कागोज", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "कार्यपत्रक", "tgt_text": "कामी कागोज", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "कार्यपत्रक", "tgt_text": "कामी कागोज", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "झंडा", "tgt_text": "ᱪᱤᱨ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "झंडा", "tgt_text": "चिर", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "झंडा", "tgt_text": "झंडा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "झंडा", "tgt_text": "झंडा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "देश", "tgt_text": "ᱫᱤᱥᱚᱢ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "देश", "tgt_text": "दिसोम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "देश", "tgt_text": "दिसुम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "देश", "tgt_text": "दिसुम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "झारखंड", "tgt_text": "ᱡᱷᱟᱨᱠᱷᱟᱱᱫ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "झारखंड", "tgt_text": "झारखांड", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "झारखंड", "tgt_text": "झारखंड", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "झारखंड", "tgt_text": "झारखंड", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "इनाम", "tgt_text": "ᱥᱤᱨᱯᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "इनाम", "tgt_text": "सिरपा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "इनाम", "tgt_text": "इनाम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "इनाम", "tgt_text": "इनाम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "खाना", "tgt_text": "ᱡᱚᱢ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "खाना", "tgt_text": "जोम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "खाना", "tgt_text": "जोम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "खाना", "tgt_text": "जोम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "पीना", "tgt_text": "ᱧᱩ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "पीना", "tgt_text": "ञू", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "पीना", "tgt_text": "नू", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "पीना", "tgt_text": "नू", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "पढ़ना", "tgt_text": "ᱯᱟᱫᱷᱟᱣ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "पढ़ना", "tgt_text": "पाड़हाव", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "पढ़ना", "tgt_text": "पड़हाव", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "पढ़ना", "tgt_text": "पड़हाव", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "लिखना", "tgt_text": "ᱚᱞ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "लिखना", "tgt_text": "ओल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "लिखना", "tgt_text": "ओल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "लिखना", "tgt_text": "ओल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "बोलना", "tgt_text": "ᱨᱚᱫ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "बोलना", "tgt_text": "रोड़", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "बोलना", "tgt_text": "काजि", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "बोलना", "tgt_text": "काजि", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "सुनना", "tgt_text": "ᱟᱱᱡᱚᱢ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "सुनना", "tgt_text": "आंजोम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "सुनना", "tgt_text": "अयुम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "सुनना", "tgt_text": "अयुम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "देखना", "tgt_text": "ᱧᱮᱞ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "देखना", "tgt_text": "ञेल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "देखना", "tgt_text": "नेल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "देखना", "tgt_text": "नेल", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "सीखना", "tgt_text": "ᱪᱮᱫ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "सीखना", "tgt_text": "चेत्", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "सीखना", "tgt_text": "इतुन", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "सीखना", "tgt_text": "इतुन", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "सिखाना", "tgt_text": "ᱪᱮᱫ ᱟᱠᱚ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "सिखाना", "tgt_text": "चेत् आको", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "सिखाना", "tgt_text": "इतु", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "सिखाना", "tgt_text": "इतु", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "जानना", "tgt_text": "ᱵᱟᱫᱟᱭ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "जानना", "tgt_text": "बाडाय", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "जानना", "tgt_text": "सरी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "जानना", "tgt_text": "सरी", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "सोचना", "tgt_text": "ᱦᱩᱫᱤᱥ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "सोचना", "tgt_text": "हुदिस", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "सोचना", "tgt_text": "उड़ुः", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "सोचना", "tgt_text": "उड़ुः", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "गिनना", "tgt_text": "ᱞᱮᱠᱷᱟ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "गिनना", "tgt_text": "लेखा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "गिनना", "tgt_text": "लेखा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "गिनना", "tgt_text": "लेखा", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "खेलना", "tgt_text": "ᱮᱱᱮᱪ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "खेलना", "tgt_text": "एनेच्", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "खेलना", "tgt_text": "इनुङ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "खेलना", "tgt_text": "इनुङ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "नाचना", "tgt_text": "ᱮᱱᱮᱪ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "नाचना", "tgt_text": "एनेच्", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "नाचना", "tgt_text": "सुसुन", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "नाचना", "tgt_text": "सुसुन", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "गाना", "tgt_text": "ᱥᱮᱨᱮᱧ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "गाना", "tgt_text": "सेरेञ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "गाना", "tgt_text": "दुरङ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "गाना", "tgt_text": "दुरङ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "चलना", "tgt_text": "ᱛᱟᱫᱟᱢ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "चलना", "tgt_text": "ताड़ाम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "चलना", "tgt_text": "सेन", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "चलना", "tgt_text": "सेन", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "दौड़ना", "tgt_text": "ᱫᱤᱨ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "दौड़ना", "tgt_text": "दीर", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "दौड़ना", "tgt_text": "निर", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "दौड़ना", "tgt_text": "निर", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "कूदना", "tgt_text": "ᱫᱚᱱ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "कूदना", "tgt_text": "दोन", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "कूदना", "tgt_text": "दोन", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "कूदना", "tgt_text": "दोन", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "बैठना", "tgt_text": "ᱫᱩᱫᱩᱵ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "बैठना", "tgt_text": "दुड़ुब", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "बैठना", "tgt_text": "दुब", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "बैठना", "tgt_text": "दुब", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "खड़ा होना", "tgt_text": "ᱛᱤᱝᱩᱱ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "खड़ा होना", "tgt_text": "तिंगुन", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "खड़ा होना", "tgt_text": "तिंगुन", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "खड़ा होना", "tgt_text": "तिंगुन", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "सोना", "tgt_text": "ᱡᱟᱯᱤᱫ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "सोना", "tgt_text": "जापिद्", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "hoc_Deva", "src_text": "सोना", "tgt_text": "दुरुम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "unr_Deva", "src_text": "सोना", "tgt_text": "दुरुम", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Olck", "src_text": "जागना", "tgt_text": "ᱵᱮᱨᱮᱫ", "nipun_code": "FLN-VOCAB", "grade": "1"}
+{"src_lang": "hin_Deva", "tgt_lang": "sat_Deva", "src_text": "जागना", "tgt_text": "बेरेत्", "nipun_code": "FLN-VOCAB", "grade": "1"}

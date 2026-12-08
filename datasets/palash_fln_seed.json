@@ -1,0 +1,48 @@
+{
+  "dataset_name": "PALASH-MTB-MLE-Classroom-OS-Seed",
+  "version": "2026.2.0",
+  "problem_statement": "SIH 2026 PS #26042 — AI-Powered Vernacular Pedagogy & Real-Time Classroom OS (Jharkhand)",
+  "nipun_goals": {
+    "HW": "Goal 1: Health and Wellbeing (स्वास्थ्य एवं कल्याण)",
+    "EC": "Goal 2: Effective Communicators (प्रभावी संप्रेषक — Grade 3 Lakshya: 60 WPM)",
+    "IL": "Goal 3: Involved Learners (सक्रिय शिक्षार्थी — Grade 3 Lakshya: Numbers up to 9,999)"
+  },
+  "soundboard_and_fln_phrases_count": 30,
+  "phrases": [
+    {"id": "p01", "grade": 0, "goal": "EC", "category": "greeting", "hi": "नमस्ते बच्चों", "en": "Hello children", "sat_olchiki": "ᱡᱚᱦᱟᱨ ᱜᱤᱫᱽᱨᱟᱹ ᱠᱚ", "sat_deva": "जोहार गिदरा को", "hoc_deva": "जोहार होनको", "unr_deva": "जोहार होनको"},
+    {"id": "p02", "grade": 0, "goal": "EC", "category": "greeting", "hi": "सुप्रभात", "en": "Good morning", "sat_olchiki": "ᱥᱮᱛᱟᱠ ᱡᱚᱦᱟᱨ", "sat_deva": "सेताक् जोहार", "hoc_deva": "सेताः जोहार", "unr_deva": "सेताः जोहार"},
+    {"id": "p03", "grade": 0, "goal": "HW", "category": "hygiene", "hi": "अपने हाथ धो लो", "en": "Wash your hands", "sat_olchiki": "ᱟᱢᱟᱜ ᱛᱤ ᱟᱹᱨᱩᱵ ᱢᱮ", "sat_deva": "आमाग ति अरुब मे", "hoc_deva": "अमाः ति अबुङ मे", "unr_deva": "अमाः ति अबुङ मे"},
+    {"id": "p04", "grade": 0, "goal": "HW", "category": "hygiene", "hi": "साफ पानी पियो", "en": "Drink clean water", "sat_olchiki": "ᱥᱟᱯᱷᱟ ᱫᱟᱜ ᱧᱩ ᱢᱮ", "sat_deva": "साफा दाक् ञु मे", "hoc_deva": "फरचा दाअ् नु मे", "unr_deva": "फरचा दाअ् नु मे"},
+    {"id": "p05", "grade": 0, "goal": "EC", "category": "command", "hi": "बैठ जाओ", "en": "Sit down", "sat_olchiki": "ᱫᱩᱲᱩᱵ ᱢᱮ", "sat_deva": "दुड़ुब मे", "hoc_deva": "दुब मे", "unr_deva": "दुब मे"},
+    {"id": "p06", "grade": 0, "goal": "EC", "category": "command", "hi": "खड़े हो जाओ", "en": "Stand up", "sat_olchiki": "ᱛᱤᱝᱜᱩᱱ ᱢᱮ", "sat_deva": "तिंगुन मे", "hoc_deva": "तिंगुन मे", "unr_deva": "तिंगुन मे"},
+    {"id": "p07", "grade": 1, "goal": "EC", "category": "command", "hi": "ध्यान से सुनो", "en": "Listen carefully", "sat_olchiki": "ᱢᱚᱱᱮ ᱞᱟᱜᱟᱣ ᱠᱟᱛᱮ ᱟᱸᱡᱚᱢ ᱢᱮ", "sat_deva": "मोने लागाव काते आंजोम मे", "hoc_deva": "बुगिन ते आयुम मे", "unr_deva": "बुगिन ते आयुम मे"},
+    {"id": "p08", "grade": 1, "goal": "EC", "category": "command", "hi": "अपनी किताब खोलो", "en": "Open your book", "sat_olchiki": "ᱟᱢᱟᱜ ᱯᱚᱛᱚᱵ ᱡᱷᱤᱡ ᱢᱮ", "sat_deva": "आमाग पोतोब झिज मे", "hoc_deva": "अमाः पुति नि मे", "unr_deva": "अमाः पुति नि मे"},
+    {"id": "p09", "grade": 1, "goal": "EC", "category": "command", "hi": "कॉपी में लिखो", "en": "Write in your notebook", "sat_olchiki": "ᱠᱷᱟᱛᱟ ᱨᱮ ᱚᱞ ᱢᱮ", "sat_deva": "खाता रे ओल मे", "hoc_deva": "कॉपी रे ओल मे", "unr_deva": "कॉपी रे ओल मे"},
+    {"id": "p10", "grade": 1, "goal": "EC", "category": "command", "hi": "मेरे बाद दोहराओ", "en": "Repeat after me", "sat_olchiki": "ᱤᱧ ᱛᱟᱭᱚᱢ ᱛᱮ ᱨᱚᱲ ᱢᱮ", "sat_deva": "इञ तायोम ते रोड़ मे", "hoc_deva": "अइङ तायोम ते काजि मे", "unr_deva": "अइङ तायोम ते काजि मे"},
+    {"id": "p11", "grade": 1, "goal": "EC", "category": "encouragement", "hi": "बहुत अच्छा शाबाश", "en": "Very good, well done!", "sat_olchiki": "ᱟᱹᱰᱤ ᱱᱟᱯᱟᱭ ᱥᱟᱨᱦᱟᱣ", "sat_deva": "अड़ि नापाय सारहाव", "hoc_deva": "एसु बुगिन", "unr_deva": "एसु बुगिन"},
+    {"id": "p12", "grade": 1, "goal": "EC", "category": "command", "hi": "श्यामपट्ट के पास आओ", "en": "Come to the blackboard", "sat_olchiki": "ᱵᱳᱨᱰ ᱥᱩᱨ ᱦᱤᱡᱩᱜ ᱢᱮ", "sat_deva": "बोर्ड सुर हिजुग मे", "hoc_deva": "बोर्ड जपाः हिजुः मे", "unr_deva": "बोर्ड जपाः हिजुः मे"},
+    {"id": "p13", "grade": 1, "goal": "IL", "category": "numeracy", "hi": "चलो गिनती करते हैं", "en": "Let us count together", "sat_olchiki": "ᱫᱮᱞᱟ ᱞᱮᱠᱷᱟ ᱵᱚᱱ ᱪᱮᱫᱟ", "sat_deva": "देला लेखा बोन चेदा", "hoc_deva": "दोला लेखा बु इतुन", "unr_deva": "दोला लेखा बु इतुन"},
+    {"id": "p14", "grade": 1, "goal": "IL", "category": "numeracy", "hi": "एक से दस तक गिनो", "en": "Count from 1 to 10", "sat_olchiki": "ᱢᱤᱫ ᱠᱷᱚᱱ ᱜᱮᱞ ᱦᱟᱹᱵᱤᱡ ᱞᱮᱠᱷᱟ ᱢᱮ", "sat_deva": "मित् खोन गेल हबिज लेखा मे", "hoc_deva": "मियाद एते गेलेया जकेद लेखा मे", "unr_deva": "मियाद एते गेलेया जकेद लेखा मे"},
+    {"id": "p15", "grade": 2, "goal": "EC", "category": "check", "hi": "क्या तुम समझ गए?", "en": "Did you understand?", "sat_olchiki": "ᱪᱮᱫ ᱟᱢ ᱵᱩᱡᱷᱟᱹᱣ ᱠᱮᱫᱟ?", "sat_deva": "चेत् आम बुझाव केदा?", "hoc_deva": "चि आम बुझाव केदा?", "unr_deva": "चि आम बुझाव केदा?"},
+    {"id": "p16", "grade": 2, "goal": "EC", "category": "student_reply", "hi": "हाँ, मैं समझ गया", "en": "Yes, I understood", "sat_olchiki": "ᱦᱚᱭ, ᱤᱧ ᱵᱩᱡᱷᱟᱹᱣ ᱠᱮᱫᱟ", "sat_deva": "होय, इञ बुझाव केदा", "hoc_deva": "हें, अइङ बुझाव केदा", "unr_deva": "हें, अइङ बुझाव केदा"},
+    {"id": "p17", "grade": 2, "goal": "EC", "category": "student_reply", "hi": "कृपया फिर से बताइए", "en": "Please explain again", "sat_olchiki": "ᱟᱨᱦᱚᱸ ᱢᱤᱫ ᱫᱷᱟᱣ ᱞᱟᱹᱭ ᱢᱮ", "sat_deva": "आरो मिद धाव लाय मे", "hoc_deva": "आरो मिद धाव काजि मे", "unr_deva": "आरो मिद धाव काजि मे"},
+    {"id": "p18", "grade": 1, "goal": "HW", "category": "student_reply", "hi": "मुझे पानी पीना है", "en": "I want to drink water", "sat_olchiki": "ᱤᱧ ᱫᱟᱜ ᱧᱩ ᱥᱟᱱᱟᱧᱟ", "sat_deva": "इञ दाक् ञु सानाञा", "hoc_deva": "अइङ दाअ् नु सनाइङा", "unr_deva": "अइङ दाअ् नु सनाइङा"},
+    {"id": "p19", "grade": 1, "goal": "HW", "category": "family", "hi": "माता और पिता", "en": "Mother and Father", "sat_olchiki": "ᱟᱭᱳ ᱟᱨ ᱵᱟᱵᱟ", "sat_deva": "आयो आर बाबा", "hoc_deva": "एंगा ओड़ोः अपु", "unr_deva": "एंगा ओड़ोः अपु"},
+    {"id": "p20", "grade": 2, "goal": "IL", "category": "nature", "hi": "साल का पेड़ और जंगल", "en": "Sal tree and forest", "sat_olchiki": "ᱥᱟᱨᱡᱚᱢ ᱫᱟᱨᱮ ᱟᱨ ᱵᱤᱨ", "sat_deva": "सरजोम दारे आर बीर", "hoc_deva": "सरजोम दारु ओड़ोः बिर", "unr_deva": "सरजोम दारु ओड़ोः बिर"},
+    {"id": "p21", "grade": 2, "goal": "IL", "category": "nature", "hi": "सूरज, चाँद और तारे", "en": "Sun, Moon and Stars", "sat_olchiki": "ᱥᱤᱸᱜᱤ, ᱪᱟᱸᱫᱚ ᱟᱨ ᱤᱯᱤᱞ", "sat_deva": "सिंगी, चाँदो आर इपिल", "hoc_deva": "सिंगी, चंदु ओड़ोः इपिल", "unr_deva": "सिंगी, चंदु ओड़ोः इपिल"},
+    {"id": "p22", "grade": 2, "goal": "IL", "category": "nature", "hi": "नदी और बारिश का पानी", "en": "River and rainwater", "sat_olchiki": "ᱜᱟᱰᱟ ᱟᱨ ᱫᱟᱜ ᱡᱟᱹᱲᱤ", "sat_deva": "गाड़ा आर दाक् जाड़ि", "hoc_deva": "गाड़ा ओड़ोः गामा दाअ्", "unr_deva": "गाड़ा ओड़ोः गामा दाअ्"},
+    {"id": "p23", "grade": 2, "goal": "EC", "category": "reading", "hi": "जोर से पढ़ो", "en": "Read aloud clearly", "sat_olchiki": "ᱟᱸᱴ ᱛᱮ ᱯᱟᱲᱦᱟᱣ ᱢᱮ", "sat_deva": "आँट ते पाड़हाव मे", "hoc_deva": "केटेः ते पढ़ाव मे", "unr_deva": "केटेः ते पढ़ाव मे"},
+    {"id": "p24", "grade": 3, "goal": "EC", "category": "orf_lakshya", "hi": "एक मिनट में कहानी पढ़ो", "en": "Read the story in one minute (60 WPM)", "sat_olchiki": "ᱢᱤᱫ ᱴᱤᱯᱤᱡ ᱨᱮ ᱠᱟᱹᱦᱱᱤ ᱯᱟᱲᱦᱟᱣ ᱢᱮ", "sat_deva": "मित् टिपिज रे कहनि पाड़हाव मे", "hoc_deva": "मियाद मिनट रे कहनि पढ़ाव मे", "unr_deva": "मियाद मिनट रे कहनि पढ़ाव मे"},
+    {"id": "p25", "grade": 3, "goal": "IL", "category": "numeracy_lakshya", "hi": "सौ और हज़ार की संख्या जोड़ो", "en": "Add hundreds and thousands (up to 9,999)", "sat_olchiki": "ᱥᱟᱭ ᱟᱨ ᱦᱟᱡᱟᱨ ᱮᱞ ᱥᱮᱞᱮᱫ ᱢᱮ", "sat_deva": "साय आर हाजार एल सेलेद मे", "hoc_deva": "सय ओड़ोः हजार लेखा जोड़ मे", "unr_deva": "सय ओड़ोः हजार लेखा जोड़ मे"},
+    {"id": "p26", "grade": 1, "goal": "HW", "category": "food", "hi": "धान और चावल की फसल", "en": "Paddy and rice crop", "sat_olchiki": "ᱦᱩᱲᱩ ᱟᱨ ᱪᱟᱣᱞᱮ", "sat_deva": "हुड़ु आर चावले", "hoc_deva": "बाबा ओड़ोः चाउलि", "unr_deva": "बाबा ओड़ोः चाउलि"},
+    {"id": "p27", "grade": 1, "goal": "EC", "category": "activity", "hi": "चित्र देखो और नाम बताओ", "en": "Look at the picture and name it", "sat_olchiki": "ᱪᱤᱛᱟᱹᱨ ᱧᱮᱞ ᱢᱮ ᱟᱨ ᱧᱩᱛᱩᱢ ᱞᱟᱹᱭ ᱢᱮ", "sat_deva": "चितार ञेल मे आर ञुतुम लाय मे", "hoc_deva": "चित्र नेल मे ओड़ोः नुतुम काजि मे", "unr_deva": "चित्र नेल मे ओड़ोः नुतुम काजि मे"},
+    {"id": "p28", "grade": 2, "goal": "HW", "category": "activity", "hi": "आओ साथ मिलकर खेलें", "en": "Come let us play together", "sat_olchiki": "ᱫᱮᱞᱟ ᱢᱤᱫ ᱛᱮ ᱵᱚᱱ ᱠᱷᱮᱞᱟ", "sat_deva": "देला मित् ते बोन खेला", "hoc_deva": "दोला मिद ते बु इनुङआ", "unr_deva": "दोला मिद ते बु इनुङआ"},
+    {"id": "p29", "grade": 3, "goal": "IL", "category": "assessment", "hi": "सही उत्तर चुनकर गोला बनाओ", "en": "Circle the correct answer", "sat_olchiki": "ᱴᱷᱤᱠ ᱛᱮᱞᱟ ᱵᱟᱪᱷᱟᱣ ᱢᱮ", "sat_deva": "ठीक तेला बाछाव मे", "hoc_deva": "सही उत्तर सला मे", "unr_deva": "सही उत्तर सला मे"},
+    {"id": "p30", "grade": 0, "goal": "EC", "category": "farewell", "hi": "कल फिर मिलेंगे, धन्यवाद!", "en": "See you tomorrow, thank you!", "sat_olchiki": "ᱜᱟᱯᱟ ᱟᱨᱦᱚᱸ ᱵᱚᱱ ᱧᱟᱯᱟᱢᱟ, ᱥᱟᱨᱦᱟᱣ!", "sat_deva": "गापा आरो बोन ञापामा, सारहाव!", "hoc_deva": "गापा आरो बु नेपेलआ, एसु जोहार!", "unr_deva": "गापा आरो बु नेपेलआ, एसु जोहार!"}
+  ],
+  "nipun_worksheet_templates": [
+    {"template_id": "nipun_hw_g1", "grade": 1, "goal": "HW", "title_hi": "स्वस्थ शरीर और साफ पानी", "competency": "Practices personal hygiene & names body parts in L1 & Hindi"},
+    {"template_id": "nipun_ec_g3", "grade": 3, "goal": "EC", "title_hi": "जंगल की कहानी (60 WPM पाठ)", "competency": "Reads bilingual story at 60 WPM with comprehension"},
+    {"template_id": "nipun_il_g3", "grade": 3, "goal": "IL", "title_hi": "संख्या ज्ञान (1 से 9,999)", "competency": "Reads, writes & adds place-value numbers up to 9,999"}
+  ]
+}

@@ -45,12 +45,16 @@ import com.teamlearner.vernacularapp.model.JharkhandPackTemplate
 import com.teamlearner.vernacularapp.model.SupportedLanguage
 import com.teamlearner.vernacularapp.ui.components.BirsaMascotBanner
 import com.teamlearner.vernacularapp.ui.components.DualScriptToggleChip
+import com.teamlearner.vernacularapp.ui.components.JudgeTelemetryHud
 import com.teamlearner.vernacularapp.ui.components.KidSpeedToggleChip
 import com.teamlearner.vernacularapp.ui.components.LanguagePairPill
 import com.teamlearner.vernacularapp.ui.components.LanguagePickerSheet
+import com.teamlearner.vernacularapp.ui.components.MultiGradeClassroomPillBar
 import com.teamlearner.vernacularapp.ui.components.OfflineShieldBadge
 import com.teamlearner.vernacularapp.ui.components.TeacherModeHoldToggle
 import com.teamlearner.vernacularapp.ui.theme.CrispWhite
+import com.teamlearner.vernacularapp.ui.theme.DangerContainer
+import com.teamlearner.vernacularapp.ui.theme.DangerRed
 import com.teamlearner.vernacularapp.ui.theme.DeepForestTeal
 import com.teamlearner.vernacularapp.ui.theme.EmeraldDark
 import com.teamlearner.vernacularapp.ui.theme.EmeraldSoft
@@ -75,6 +79,9 @@ import com.teamlearner.vernacularapp.viewmodel.HomeViewModel
 @Composable
 fun HomeScreen(
     viewModel: HomeViewModel,
+    onOpenVoiceClassroom: () -> Unit,
+    onOpenPictureBoard: () -> Unit,
+    onOpenStudentPulse: () -> Unit,
     onOpenWorksheetStudio: () -> Unit,
     onOpenTranslate: () -> Unit,
     onOpenCameraScanner: () -> Unit,
@@ -129,7 +136,7 @@ fun HomeScreen(
                             color = DeepForestTeal
                         )
                         Text(
-                            text = "Class ${state.profile.grade} • ${state.targetLanguage.fullDisplayLabel(state.scriptMode)}",
+                            text = "${if (state.profile.grade == 0) "Balvatika" else "Class ${state.profile.grade}"} • ${state.targetLanguage.fullDisplayLabel(state.scriptMode)}",
                             style = MaterialTheme.typography.labelMedium,
                             color = InkSecondary
                         )
@@ -142,17 +149,93 @@ fun HomeScreen(
             }
         }
 
-        // 2. Stars, Streak, Offline Shield & Voice Speed Row
+        // 2. Toggleable SIH Judge Telemetry HUD, Multi-Grade Switcher, Stars & Voice Speed
         item {
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.spacedBy(8.dp),
-                verticalAlignment = Alignment.CenterVertically
+            Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                JudgeTelemetryHud(
+                    isOnline = state.isOnline,
+                    ramSnapshot = state.ramSnapshot
+                )
+                MultiGradeClassroomPillBar(
+                    selectedGrade = state.profile.grade,
+                    onSelectGrade = { viewModel.selectGrade(it) }
+                )
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(8.dp),
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    MiniStatPill("⭐", "${state.profile.starsCount}", GoldenSand, MarigoldDark)
+                    MiniStatPill("🔥", "${state.profile.streakDays}d", WarmPeach, TerracottaCoral)
+                    Spacer(modifier = Modifier.weight(1f))
+                    KidSpeedToggleChip(isSlowMode = state.isSlowTts, onToggle = { viewModel.toggleTtsSpeed() })
+                }
+            }
+        }
+
+        // 2b. FLAGSHIP SIH 2026 HERO — Real-Time Offline Voice Classroom Mode
+        item {
+            Card(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .clip(RoundedCornerShape(24.dp))
+                    .clickable(onClick = onOpenVoiceClassroom),
+                shape = RoundedCornerShape(24.dp),
+                colors = CardDefaults.cardColors(containerColor = DeepForestTeal),
+                border = BorderStroke(1.8.dp, MarigoldSun),
+                elevation = CardDefaults.cardElevation(defaultElevation = 4.dp)
             ) {
-                MiniStatPill("⭐", "${state.profile.starsCount}", GoldenSand, MarigoldDark)
-                MiniStatPill("🔥", "${state.profile.streakDays}d", WarmPeach, TerracottaCoral)
-                Spacer(modifier = Modifier.weight(1f))
-                KidSpeedToggleChip(isSlowMode = state.isSlowTts, onToggle = { viewModel.toggleTtsSpeed() })
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(16.dp),
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Box(
+                        modifier = Modifier
+                            .size(54.dp)
+                            .clip(CircleShape)
+                            .background(TerracottaCoral),
+                        contentAlignment = Alignment.Center
+                    ) {
+                        Text(text = "🎙️", fontSize = 27.sp)
+                    }
+                    Spacer(modifier = Modifier.width(12.dp))
+                    Column(
+                        modifier = Modifier.weight(1f),
+                        verticalArrangement = Arrangement.spacedBy(4.dp)
+                    ) {
+                        Row(
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(6.dp)
+                        ) {
+                            Text(
+                                text = "Voice Classroom Mode",
+                                style = MaterialTheme.typography.titleMedium,
+                                fontWeight = FontWeight.ExtraBold,
+                                color = CrispWhite
+                            )
+                            Surface(shape = RoundedCornerShape(50), color = MarigoldSun) {
+                                Text(
+                                    text = "⚡ <3s",
+                                    modifier = Modifier.padding(horizontal = 7.dp, vertical = 2.dp),
+                                    style = MaterialTheme.typography.labelSmall,
+                                    fontWeight = FontWeight.ExtraBold,
+                                    color = InkPrimary
+                                )
+                            }
+                        }
+                        Text(
+                            text = "Live Hindi ↔ Santali / Ho / Mundari speech dialogue with latency timer & offline TTS",
+                            style = MaterialTheme.typography.labelMedium,
+                            color = CrispWhite.copy(alpha = 0.9f),
+                            maxLines = 2,
+                            overflow = TextOverflow.Ellipsis
+                        )
+                    }
+                    Spacer(modifier = Modifier.width(6.dp))
+                    Text(text = "→", fontSize = 24.sp, fontWeight = FontWeight.Bold, color = MarigoldSun)
+                }
             }
         }
 
@@ -194,7 +277,7 @@ fun HomeScreen(
             }
         }
 
-        // 5. 2x2 Big Pastel Storybook Tool Cards
+        // 5. 3x2 Bilingual Rural Classroom OS Tool Cards (56dp+ Daylight High-Contrast)
         item {
             Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                 Row(
@@ -202,8 +285,31 @@ fun HomeScreen(
                     horizontalArrangement = Arrangement.spacedBy(10.dp)
                 ) {
                     PastelToolTile(
+                        emoji = "🔢",
+                        title = "चित्र बोर्ड / Visual",
+                        subtitle = "1–20 + 9,999 & Words",
+                        bg = PastelMint,
+                        accent = DeepForestTeal,
+                        onClick = onOpenPictureBoard,
+                        modifier = Modifier.weight(1f)
+                    )
+                    PastelToolTile(
+                        emoji = "📊",
+                        title = "निपुण / ORF Pulse",
+                        subtitle = "HW/EC/IL • 60 WPM",
+                        bg = GoldenSand,
+                        accent = MarigoldDark,
+                        onClick = onOpenStudentPulse,
+                        modifier = Modifier.weight(1f)
+                    )
+                }
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(10.dp)
+                ) {
+                    PastelToolTile(
                         emoji = "🎙️",
-                        title = "Talk & Translate",
+                        title = "अनुवाद / Translate",
                         subtitle = "12 languages offline",
                         bg = PastelSky,
                         accent = MidnightIndigo,
@@ -212,8 +318,8 @@ fun HomeScreen(
                     )
                     PastelToolTile(
                         emoji = "📝",
-                        title = "Make Worksheet",
-                        subtitle = "Any topic → quiz",
+                        title = "कार्यपत्रक / Sheet",
+                        subtitle = "NIPUN PDF & Quiz",
                         bg = PastelLavender,
                         accent = DeepForestTeal,
                         onClick = onOpenWorksheetStudio,
@@ -226,7 +332,7 @@ fun HomeScreen(
                 ) {
                     PastelToolTile(
                         emoji = "📸",
-                        title = "Scan Book",
+                        title = "स्कैन / Scan Book",
                         subtitle = "Offline camera OCR",
                         bg = PastelPeach,
                         accent = TerracottaCoral,
@@ -235,7 +341,7 @@ fun HomeScreen(
                     )
                     PastelToolTile(
                         emoji = "🃏",
-                        title = "Flip Cards",
+                        title = "कार्ड / Flip Cards",
                         subtitle = "${state.masteredCards} mastered",
                         bg = PastelMint,
                         accent = EmeraldDark,
